@@ -11,6 +11,7 @@ export const THEMES = [
   'minimalist',
   'organic',
   'playful',
+  'latent',
 ];
 
 function pickTheme() {

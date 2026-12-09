@@ -22,7 +22,7 @@ The site picks a **random design theme on every page load** (client-side, since 
 - `themes/<name>/style.css` — that theme's styles.
 - `images/` — logos and photos.
 
-Themes: `classic` (original gold header with typewriter, uses Tachyons), `brutalist`, `editorial`, `green`, `luxury`, `maximalist`, `minimalist`, `organic`, `playful`.
+Themes: `classic` (original gold header with typewriter, uses Tachyons), `brutalist`, `editorial`, `green`, `luxury`, `maximalist`, `minimalist`, `organic`, `playful`, `latent` (generative wood grain, dithered portrait, streaming intro).
 
 To add a theme: create `themes/<name>/theme.js` + `style.css` and add the name to `THEMES` in `js/main.js`.
 
