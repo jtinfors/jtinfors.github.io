@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Jens Tinfors | AI creative technologist",
+    "description": "Jens Tinfors – AI creative technologist based in Sweden with 25+ years as a senior fullstack developer.",
+    "domain": "jenstinfors.com"
+  },
+  "name": { "first": "Jens", "last": "Tinfors", "full": "Jens Tinfors" },
+  "role": "AI creative technologist",
+  "location": "Sweden",
+  "experience": "25+",
+  "tagline": "From startups to platforms used by millions",
+  "skills": ["React", "Next.js", "SwiftUI", "Jetpack Compose"],
+  "photo": { "src": "images/jens.png", "alt": "Jens Tinfors" },
+  "company": {
+    "name": "Tinfors Creative AB",
+    "url": "https://foretagsinfo.bolagsverket.se/sok-foretagsinformation-web/foretag/5591819361/foretagsform/AB",
+    "logo": "images/mosshoken.png"
+  },
+  "intro": [
+    "Hi! I&#39;m Jens Tinfors, an AI creative technologist based in Sweden. I spent 25+ years as a senior fullstack developer building production systems, from startups to platforms used by millions. Today I focus on building with AI and putting it to work in real products and development workflows.",
+    "My background is in React, Next.js and JavaScript, as well as mobile development with SwiftUI and Jetpack Compose. That full-stack experience is what I bring to AI work: knowing how to turn a promising model into a reliable, shippable product. A strong sense of ownership and curiosity for the full product still draws me across the entire tech stack <i>(see Curriculum Vitae below)</i>.",
+    "I prioritize pragmatic, maintainable solutions that deliver value quickly. End-user outcomes matter more than technical elegance for its own sake. I also believe a collaborative, high-energy team culture is just as important as the technical work itself."
+  ],
+  "quote": "End-user outcomes matter more than technical elegance for its own sake.",
+  "randomFact": {
+    "label": "Random fact about me:",
+    "text": "I hold a Journeyman&#39;s Certificate in fine woodworking 👨‍🔧 🪑"
+  },
+  "leadership": {
+    "heading": "Leadership &amp; Responsibilities",
+    "items": [
+      "Technical lead and consultant roles across multiple organisations",
+      "Product owner of internal A/B testing platform (SVT)",
+      "Full lifecycle development — backend, frontend, and mobile",
+      "Cross-functional collaboration across design, product, and engineering"
+    ]
+  },
+  "cta": {
+    "text": "Available for consulting engagements",
+    "linkText": "let&#39;s talk",
+    "url": "https://www.linkedin.com/in/jenstinfors/"
+  },
+  "cv": {
+    "heading": "Curriculum Vitae",
+    "entries": [
+      {
+        "company": "SVT Play",
+        "url": "https://svtplay.se",
+        "logo": "images/svtplay.png",
+        "start": "2025",
+        "end": null,
+        "description": "App developer of SVT Play, leveraging AI as an integrated part of the development workflow. Product owner of internal A/B testing tool. Tech stack includes but is not limited to: iOS development using SwiftUI, Android development using Jetpack Compose."
+      },
+      {
+        "company": "SVT Barn",
+        "url": "https://svtbarn.se",
+        "logo": "images/svtbarn.png",
+        "start": "2017",
+        "end": "2024",
+        "description": "Senior fullstack developer at SVT Barn for 7+ years, building streaming features for one of Sweden's most-used children's platforms. Product owner of an internal A/B testing tool adopted across SVT. Stack: React, CSS Modules, Akamai, iOS (Swift), and Android (Kotlin)."
+      },
+      {
+        "company": "Beamon People",
+        "url": "https://www.beamonpeople.se/",
+        "logo": "images/beamon.png",
+        "start": "2016",
+        "end": "2017",
+        "description": "Technical consultant and team lead, driving delivery across client engagements."
+      },
+      {
+        "company": "HIOT Labs / Polygongroup",
+        "url": "https://digital.polygongroup.com/",
+        "logo": "images/hiot.png",
+        "start": "2016",
+        "end": "2016",
+        "description": "Full system ownership at an IoT startup — designed and built an end-to-end platform for detecting water leaks and preventing property damage. Covered the entire stack: time-series databases, APIs, web app, and iOS/Android apps via React Native. Node.js, React, socket.io."
+      },
+      {
+        "company": "Hemnet",
+        "url": "https://www.hemnet.se/",
+        "logo": "images/hemnet.png",
+        "start": "2016",
+        "end": "2016",
+        "description": "Replaced a legacy data visualisation product with a custom solution, delivering statistical property data to users via Chart.js, React, CSS Modules, and Ruby on Rails."
+      },
+      {
+        "company": "Viaplay",
+        "url": "https://viaplay.se/",
+        "logo": "images/viaplay.png",
+        "start": "2014",
+        "end": "2015",
+        "description": "Built and maintained frontend and backend systems for one of Scandinavia's leading streaming platforms. Node.js, JavaScript, CSS."
+      },
+      {
+        "company": "Kungliga Biblioteket (Royal Swedish Library)",
+        "url": "https://www.kb.se/",
+        "logo": "images/kb.png",
+        "start": "2013",
+        "end": "2013",
+        "description": "Built the internal Libris CMS and supporting web apps for Sweden's national library. Python, Flask, Django."
+      },
+      {
+        "company": "Antagning.se",
+        "url": "https://www.antagning.se/",
+        "logo": "images/uhr.png",
+        "start": "2012",
+        "end": "2012",
+        "description": "Rebuilt Sweden's national university admissions platform from the ground up. Java, JavaScript, CSS."
+      },
+      {
+        "company": "SLL (Stockholm Healthcare)",
+        "url": "https://www.sll.se/",
+        "logo": "images/sll.png",
+        "start": "2011",
+        "end": "2011",
+        "description": "Commissioned for a pre-study; delivered a fully working realtime collaboration web app instead. Ruby on Rails, weekly sprint cadence with stakeholder demos."
+      },
+      {
+        "company": "Linnaeus University",
+        "url": "https://lnu.se/",
+        "logo": "images/lnu.png",
+        "start": "2007",
+        "end": "2011",
+        "description": "Built and maintained the public website, intranet, and student platform for Linnaeus University across a broad technology stack: Ruby on Rails, Java/Spring, JavaScript, CSS, MySQL, hosted on Ubuntu servers."
+      },
+      {
+        "company": "Ericsson",
+        "url": "https://www.ericsson.com/",
+        "logo": "images/ericsson.png",
+        "start": "1999",
+        "end": "2007",
+        "description": "Seven-year tenure spanning developer, tester, team lead, and sourcing engineer roles. Delivered custom hardware and software solutions for global customers, including international on-site installations."
+      }
+    ]
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/jenstinfors/",
+    "github": "https://github.com/jtinfors"
+  },
+  "buzzwords": [
+    "React", "Next.js", "SwiftUI", "Jetpack Compose", "Node.js", "TypeScript",
+    "Full Stack Development", "Product Ownership", "A/B Testing", "Streaming Platforms",
+    "CSS Modules", "Ruby on Rails", "System Architecture", "Mobile Development",
+    "API Design", "Team Leadership", "IoT Systems", "Agile Development", "React Native",
+    "Python & Django", "AI creative technologist", "Performance Optimisation",
+    "Cross-platform Apps", "25+ Years Experience"
+  ]
+}

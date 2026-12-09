@@ -12,10 +12,20 @@ Changes pushed to the `master` branch are automatically deployed via GitHub Page
 
 ## Architecture
 
-The entire site is a single file: `index.html`. It uses:
+The site picks a **random design theme on every page load** (client-side, since GitHub Pages is static) and renders shared content into it.
 
-- **Tachyons** (loaded from CDN) for utility-first CSS styling
-- **Vanilla JavaScript** (inline `<script>` at bottom of body) for the animated typewriter header that cycles through shuffled buzzwords
-- **`images/`** directory for all logo and photo assets
+- `index.html` — minimal shell; loads `js/main.js` and hides the body until a theme has rendered.
+- `content.json` — **all site text** (intro, leadership, CV entries, links, buzzwords). Edit text here, never in themes. Strings are HTML snippets (use `&amp;`, `&#39;` etc.), except `buzzwords` which are plain text.
+- `js/main.js` — theme list (`THEMES`), random pick, `?theme=<name>` override, loads CSS and renders.
+- `js/shared.js` — helpers used by themes (period formatting, CTA/fact lines, footer links, SVG icons).
+- `themes/<name>/theme.js` — exports `render(content)` returning the page markup, plus optional `fonts`, `stylesheets`, `bodyClass` and `init(content)` (for scripts like the typewriter).
+- `themes/<name>/style.css` — that theme's styles.
+- `images/` — logos and photos.
 
-There is no CSS file — all custom styles are in a `<style>` block inside `index.html`, and all layout is done with Tachyons utility classes.
+Themes: `classic` (original gold header with typewriter, uses Tachyons), `brutalist`, `editorial`, `green`, `luxury`, `maximalist`, `minimalist`, `organic`, `playful`.
+
+To add a theme: create `themes/<name>/theme.js` + `style.css` and add the name to `THEMES` in `js/main.js`.
+
+## Local development
+
+ES modules and `fetch` need HTTP (not `file://`): run `python3 -m http.server` and open `http://localhost:8000/?theme=<name>`.

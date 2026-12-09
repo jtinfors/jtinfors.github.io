@@ -3,109 +3,25 @@
 
 <head>
   <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Jens Tinfors | AI creative technologist</title>
-  <meta http-equiv="Content-Security-Policy" nonce="2726c7f26c" script-src="self" />
-  <link rel="stylesheet" href="https://unpkg.com/tachyons@4.10.0/css/tachyons.min.css" />
+  <meta name="description" content="Jens Tinfors – AI creative technologist based in Sweden with 25+ years as a senior fullstack developer." />
   <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="content.json" as="fetch" crossorigin>
+  <!-- Hide the page until the randomly chosen theme has rendered (avoids a flash of unstyled content). -->
+  <style>html:not(.ready) body { visibility: hidden; }</style>
+  <noscript><style>html:not(.ready) body { visibility: visible; }</style></noscript>
+  <script type="module" src="js/main.js"></script>
 </head>
 
-<body class="w-100 sans-serif bg-white">
-  <main>
-    <div>
-      <article>
-        <header class="bg-gold sans-serif">
-          <div class="center pa4 ph7-l">
-            <h3 class="bg-black-90 ph3 pv1 tracked-tight pointer f2 f1-m f-headline-l measure-narrow lh-title mv0">
-              <span class="lh-copy white" id="heading"></span>
-              <span class="blink font-light white">|</span>
-            </h3>
-          </div>
-        </header>
-
-        <style>
-          .intro-photo { float: right; width: 30%; max-width: 220px; min-width: 120px; margin: 0 0 1rem 1.5rem; border-radius: 4px; overflow: hidden; }
-          .intro-photo img { width: 100%; display: block; }
-          .intro-clearfix::after { content: ''; display: table; clear: both; }
-        </style>
-
-        <div class="pa4 ph7-l georgia mw9-l center">
-          <div class="intro-clearfix">
-            <div class="intro-photo">
-              <img src="images/jens.png" alt="Jens Tinfors" />
-            </div>
-            <p class="f3 f3-ns lh-copy measure georgia">
-              Hi! I&#39;m Jens Tinfors, an AI creative technologist based in Sweden. I spent 25+ years as a senior fullstack developer building production systems, from startups to platforms used by millions. Today I focus on building with AI and putting it to work in real products and development workflows.
-            </p>
-            <p class="f3 f3-ns lh-copy measure georgia">
-              My background is in React, Next.js and JavaScript, as well as mobile development with SwiftUI and Jetpack Compose. That full-stack experience is what I bring to AI work: knowing how to turn a promising model into a reliable, shippable product. A strong sense of ownership and curiosity for the full product still draws me across the entire tech stack <i>(see Curriculum Vitae below)</i>.
-            </p>
-            <p class="f3 f3-ns lh-copy measure georgia">
-              I prioritize pragmatic, maintainable solutions that deliver value quickly. End-user outcomes matter more than technical elegance for its own sake. I also believe a collaborative, high-energy team culture is just as important as the technical work itself.
-            </p>
-            <p class="f3 f3-ns lh-copy measure georgia">
-              <em>Random fact about me:</em> I hold a Journeyman&#39;s Certificate in fine woodworking 👨‍🔧 🪑
-            </p>
-          </div>
-
-          <h2 class="f4 fw6 tracked ttu mt4">Leadership &amp; Responsibilities</h2>
-          <ul class="f4 lh-copy measure">
-            <li>Technical lead and consultant roles across multiple organisations</li>
-            <li>Product owner of internal A/B testing platform (SVT)</li>
-            <li>Full lifecycle development — backend, frontend, and mobile</li>
-            <li>Cross-functional collaboration across design, product, and engineering</li>
-          </ul>
-
-          <p class="f4 lh-copy measure b">
-            Available for consulting engagements — <a href="https://www.linkedin.com/in/jenstinfors/">let&#39;s talk</a>.
-          </p>
-
-          <h2 id="cv">Curriculum Vitae</h2>
-
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://svtplay.se"><div class="dtc w3"><img src="images/svtplay.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">SVT Play</h1><h2 class="f6 fw4 mt2 mb0 black-60">App developer of SVT Play, leveraging AI as an integrated part of the development workflow. Product owner of internal A/B testing tool. Tech stack includes but is not limited to: iOS development using SwiftUI, Android development using Jetpack Compose.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2025 - (ongoing)</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://svtbarn.se"><div class="dtc w3"><img src="images/svtbarn.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">SVT Barn</h1><h2 class="f6 fw4 mt2 mb0 black-60">Senior fullstack developer at SVT Barn for 7+ years, building streaming features for one of Sweden's most-used children's platforms. Product owner of an internal A/B testing tool adopted across SVT. Stack: React, CSS Modules, Akamai, iOS (Swift), and Android (Kotlin).</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2017 - 2024</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://www.beamonpeople.se/"><div class="dtc w3"><img src="images/beamon.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">Beamon People</h1><h2 class="f6 fw4 mt2 mb0 black-60">Technical consultant and team lead, driving delivery across client engagements.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2016 - 2017</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://digital.polygongroup.com/"><div class="dtc w3"><img src="images/hiot.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">HIOT Labs / Polygongroup</h1><h2 class="f6 fw4 mt2 mb0 black-60">Full system ownership at an IoT startup — designed and built an end-to-end platform for detecting water leaks and preventing property damage. Covered the entire stack: time-series databases, APIs, web app, and iOS/Android apps via React Native. Node.js, React, socket.io.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2016</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://www.hemnet.se/"><div class="dtc w3"><img src="images/hemnet.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">Hemnet</h1><h2 class="f6 fw4 mt2 mb0 black-60">Replaced a legacy data visualisation product with a custom solution, delivering statistical property data to users via Chart.js, React, CSS Modules, and Ruby on Rails.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2016</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://viaplay.se/"><div class="dtc w3"><img src="images/viaplay.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">Viaplay</h1><h2 class="f6 fw4 mt2 mb0 black-60">Built and maintained frontend and backend systems for one of Scandinavia's leading streaming platforms. Node.js, JavaScript, CSS.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2014 - 2015</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://www.kb.se/"><div class="dtc w3"><img src="images/kb.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">Kungliga Biblioteket (Royal Swedish Library)</h1><h2 class="f6 fw4 mt2 mb0 black-60">Built the internal Libris CMS and supporting web apps for Sweden's national library. Python, Flask, Django.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2013</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://www.antagning.se/"><div class="dtc w3"><img src="images/uhr.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">Antagning.se</h1><h2 class="f6 fw4 mt2 mb0 black-60">Rebuilt Sweden's national university admissions platform from the ground up. Java, JavaScript, CSS.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2012</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://www.sll.se/"><div class="dtc w3"><img src="images/sll.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">SLL (Stockholm Healthcare)</h1><h2 class="f6 fw4 mt2 mb0 black-60">Commissioned for a pre-study; delivered a fully working realtime collaboration web app instead. Ruby on Rails, weekly sprint cadence with stakeholder demos.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2011</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://lnu.se/"><div class="dtc w3"><img src="images/lnu.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">Linnaeus University</h1><h2 class="f6 fw4 mt2 mb0 black-60">Built and maintained the public website, intranet, and student platform for Linnaeus University across a broad technology stack: Ruby on Rails, Java/Spring, JavaScript, CSS, MySQL, hosted on Ubuntu servers.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">2007 - 2011</dd></dl></div></a></article>
-          <article><a class="link dt w-100 bb b--black-10 pb2 mt2 dim blue" href="https://www.ericsson.com/"><div class="dtc w3"><img src="images/ericsson.png" class="db w-100" /></div><div class="dtc v-top pl2"><h1 class="f6 f5-ns fw6 lh-title black mv0">Ericsson</h1><h2 class="f6 fw4 mt2 mb0 black-60">Seven-year tenure spanning developer, tester, team lead, and sourcing engineer roles. Delivered custom hardware and software solutions for global customers, including international on-site installations.</h2><dl class="mt2 f6"><dt class="clip">span</dt><dd class="ml0">1999 - 2007</dd></dl></div></a></article>
-        </div>
-
-        <footer class="pv4 ph3 ph5-ns tc">
-          <a class="link hover-silver near-black dib h2 w2 mr3" href="https://foretagsinfo.bolagsverket.se/sok-foretagsinformation-web/foretag/5591819361/foretagsform/AB" title="Mosshoken Labs AB at Bolagsverket"><img src="images/mosshoken.png"></a>
-          <a class="link hover-silver near-black dib h2 w2 mr3" href="https://www.linkedin.com/in/jenstinfors/" title="LinkedIn">LinkedIn</a>
-          <a class="link near-black hover-silver dib h2 w2 mr3" href="https://github.com/jtinfors" title="GitHub">GitHub</a>
-        </footer>
-      </article>
-    </div>
-  </main>
-  <script nonce="2726c7f26c">
-    let handle;
-    function shuffle(array) { let currentIndex = array.length, randomIndex; while (currentIndex > 0) { randomIndex = Math.floor(Math.random() * currentIndex); currentIndex--; [array[currentIndex], array[randomIndex]] = [array[randomIndex], array[currentIndex]]; } return array; }
-    var buzzwords = shuffle([
-      'React','Next.js','SwiftUI','Jetpack Compose','Node.js','TypeScript','Full Stack Development','Product Ownership','A/B Testing','Streaming Platforms','CSS Modules','Ruby on Rails','System Architecture','Mobile Development','API Design','Team Leadership','IoT Systems','Agile Development','React Native','Python & Django','AI creative technologist','Performance Optimisation','Cross-platform Apps','25+ Years Experience'
-    ]);
-    const startBlink = function () { const blink = document.querySelector('.blink'); handle = setInterval(() => { blink.style.visibility = blink.style.visibility === 'hidden' ? 'visible' : 'hidden'; }, 500); };
-    const stopBlink = function () { const blink = document.querySelector('.blink'); blink.style.visibility = 'visible'; clearInterval(handle); };
-    async function replaceHeader() {
-      const heading = document.getElementById('heading');
-      const current = heading.innerText;
-      const next = buzzwords[(buzzwords.indexOf(current) + 1) % buzzwords.length];
-      const CHAR_DELAY = 40;
-      const WORD_DELAY = 2300;
-      stopBlink();
-      while (heading.innerText.length > 0) { heading.innerText = heading.innerText.slice(0, -1); await new Promise(resolve => setTimeout(resolve, CHAR_DELAY)); }
-      for (let i = 0; i < next.length; i++) { heading.innerText += next[i]; await new Promise(resolve => setTimeout(resolve, CHAR_DELAY)); }
-      startBlink();
-      await new Promise(resolve => setTimeout(resolve, WORD_DELAY));
-      replaceHeader();
-    }
-    startBlink();
-    setTimeout(() => { replaceHeader(); }, 4000);
-  </script>
+<body>
+  <noscript>
+    <p>Jens Tinfors — AI creative technologist based in Sweden.
+      <a href="https://www.linkedin.com/in/jenstinfors/">LinkedIn</a> ·
+      <a href="https://github.com/jtinfors">GitHub</a></p>
+  </noscript>
 </body>
 
 </html>

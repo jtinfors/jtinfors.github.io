@@ -1,0 +1,373 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --paper:  #EDE5D4;
+  --ink:    #0E0D0B;
+  --red:    #C9271A;
+  --muted:  #7A6F60;
+  --rule:   2px solid #0E0D0B;
+  --rule-heavy: 5px solid #0E0D0B;
+}
+
+html {
+  background: var(--ink);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Mono', 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.6;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0;
+  position: relative;
+}
+
+/* ── GRAIN OVERLAY ── */
+body::after {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.025;
+  z-index: 9999;
+}
+
+/* ── RED LEFT STRIPE ── */
+.page-wrap {
+  border-left: 6px solid var(--red);
+  padding: 0 48px 0 42px;
+}
+
+/* ── TOP BAR ── */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: var(--rule);
+  padding: 11px 0;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.topbar .dot {
+  color: var(--red);
+  margin: 0 6px;
+}
+
+/* ── HEADER ── */
+header {
+  padding: 28px 0 0;
+}
+
+.name-block {
+  font-family: 'Bebas Neue', 'Arial Black', sans-serif;
+  line-height: 0.86;
+  letter-spacing: 0.01em;
+}
+
+.name-first {
+  font-size: clamp(80px, 16vw, 160px);
+  display: block;
+  color: var(--ink);
+}
+
+.name-last {
+  font-size: clamp(80px, 16vw, 160px);
+  display: block;
+  color: var(--red);
+}
+
+.header-rule {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-top: var(--rule-heavy);
+  border-bottom: var(--rule);
+  margin-top: 14px;
+  padding: 10px 0;
+  gap: 16px;
+}
+
+.header-role {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(20px, 3.5vw, 32px);
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.header-meta {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: right;
+  line-height: 1.8;
+}
+
+/* ── BIO ── */
+.bio {
+  padding: 44px 0;
+  border-bottom: var(--rule);
+}
+
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  gap: 48px;
+  align-items: start;
+}
+
+.bio-text p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+  max-width: 58ch;
+}
+.bio-text p:last-child { margin-bottom: 0; }
+
+.bio-photo-wrap {
+  position: sticky;
+  top: 24px;
+}
+
+.bio-photo-label {
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 5px 8px;
+  text-align: center;
+}
+
+.bio-photo-wrap img {
+  width: 100%;
+  display: block;
+  border: var(--rule);
+  border-top: none;
+  filter: grayscale(15%) contrast(1.05);
+}
+
+.bio-photo-caption {
+  border: var(--rule);
+  border-top: none;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  padding: 5px 8px;
+  text-transform: uppercase;
+}
+
+/* ── SECTION LABEL ── */
+.section-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 38px;
+  letter-spacing: 0.04em;
+  margin-bottom: 18px;
+}
+
+/* ── LEADERSHIP ── */
+.leadership {
+  padding: 44px 0;
+  border-bottom: var(--rule);
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+}
+
+.leadership-item {
+  padding: 11px 12px 11px 0;
+  border-bottom: 1px solid rgba(14,13,11,0.2);
+  font-size: 13px;
+  line-height: 1.5;
+  display: flex;
+  gap: 8px;
+}
+
+.leadership-item::before {
+  content: '→';
+  color: var(--red);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.cta {
+  margin-top: 24px;
+  font-size: 13px;
+}
+
+.cta a {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 2px solid var(--red);
+  padding-bottom: 1px;
+}
+
+.cta a:hover {
+  background: var(--red);
+  color: var(--paper);
+}
+
+/* ── CV ── */
+.cv {
+  padding: 44px 0 0;
+}
+
+.cv-list {
+  margin-top: 4px;
+}
+
+.cv-entry {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 0 28px;
+  border-bottom: 1px solid rgba(14,13,11,0.18);
+  padding: 22px 0;
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+}
+
+.cv-entry::before {
+  content: '';
+  position: absolute;
+  left: -48px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: transparent;
+  transition: background 0.12s;
+}
+
+.cv-entry:hover::before {
+  background: var(--red);
+}
+
+.cv-entry:hover {
+  background: rgba(201,39,26,0.03);
+}
+
+.cv-year {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  color: var(--muted);
+  padding-top: 6px;
+  line-height: 1.1;
+}
+
+.cv-year-current {
+  color: var(--red);
+}
+
+.cv-body {}
+
+.cv-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 7px;
+}
+
+.cv-logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: grayscale(100%) contrast(0.75);
+  opacity: 0.65;
+}
+
+.cv-company {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.cv-desc {
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: #3A3630;
+  max-width: 68ch;
+}
+
+/* ── FOOTER ── */
+footer {
+  border-top: var(--rule-heavy);
+  margin-top: 48px;
+  padding: 28px 0 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.footer-links a {
+  color: var(--muted);
+  transition: color 0.12s;
+  display: block;
+}
+
+.footer-links a:hover {
+  color: var(--ink);
+}
+
+.footer-links svg,
+.footer-links img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+  .page-wrap {
+    padding: 0 20px 0 18px;
+  }
+  .bio-grid {
+    grid-template-columns: 1fr;
+  }
+  .bio-photo-wrap {
+    max-width: 150px;
+    position: static;
+  }
+  .leadership-grid {
+    grid-template-columns: 1fr;
+  }
+  .cv-entry {
+    grid-template-columns: 72px 1fr;
+    gap: 0 16px;
+  }
+  .cv-entry::before {
+    left: -24px;
+  }
+  .header-rule {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  .header-meta { text-align: left; }
+}
+
