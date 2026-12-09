@@ -662,3 +662,17 @@ footer {
   .cv-cell-dark, .cv-cell-ericsson { grid-column: span 1; grid-template-columns: 60px 1fr; }
   .leadership-grid { grid-template-columns: 1fr; }
 }
+
+/* ── Mobile fixes ── */
+.hero-photo img { object-position: 100% 55%; }
+@media (max-width: 500px) {
+  /* keep all seven name tiles on one row */
+  .hero-tiles { flex-wrap: nowrap; gap: 4px; }
+  .tile {
+    width: min(44px, calc((100vw - 56px - 6 * 4px - 6px) / 7));
+    height: min(44px, calc((100vw - 56px - 6 * 4px - 6px) / 7));
+    font-size: min(24px, calc((100vw - 56px) / 13));
+    border-width: 2px; border-radius: 9px; box-shadow: 3px 3px 0 var(--black);
+  }
+  .hero-years-label { font-size: 10px; }
+}

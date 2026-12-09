@@ -526,3 +526,21 @@ footer {
     padding: 40px 28px;
   }
 }
+
+/* ── Mobile fixes ── */
+.hero-photo-panel img { object-position: 100% 55%; }
+@media (max-width: 768px) {
+  /* let grid columns shrink below their content's min width */
+  .bio-layout { grid-template-columns: minmax(0, 1fr); }
+  .bio-stat-label { letter-spacing: 0.06em; }
+}
+@media (max-width: 400px) {
+  .section-inner { padding: 0 20px; }
+  .hero-credentials { padding: 36px 20px; }
+  .bio-stat-num { font-size: 30px; }
+}
+@media (max-width: 360px) {
+  .bio-stat { padding: 16px 6px; }
+  .bio-stat-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bio-stat-label { letter-spacing: 0; font-size: 10px; }
+}

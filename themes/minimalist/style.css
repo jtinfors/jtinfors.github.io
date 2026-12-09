@@ -227,3 +227,6 @@ footer {
   .portrait { width: 56px; height: 56px; }
   .cv-entry { grid-template-columns: 60px 1fr; gap: 0 12px; }
 }
+
+/* ── Mobile fixes ── */
+.portrait img { object-position: 100% 60%; }

@@ -296,6 +296,6 @@ export function init(c) {
   stream.classList.add('armed');
   const io = new IntersectionObserver((entries) => {
     if (entries.some((e) => e.isIntersecting)) { stream.classList.add('streamed'); io.disconnect(); }
-  }, { threshold: 0.15 });
+  }, { rootMargin: '0px 0px -15% 0px' });
   io.observe(stream);
 }

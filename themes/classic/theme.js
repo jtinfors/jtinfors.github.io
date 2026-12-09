@@ -41,9 +41,9 @@ export function render(c) {
         </div>
 
         <footer class="pv4 ph3 ph5-ns tc">
-          <a class="link hover-silver near-black dib h2 w2 mr3" href="${c.company.url}" title="${c.company.name} at Bolagsverket"><img src="${c.company.logo}" alt="${c.company.name}"></a>
-          <a class="link hover-silver near-black dib h2 w2 mr3" href="${c.links.linkedin}" title="LinkedIn">LinkedIn</a>
-          <a class="link near-black hover-silver dib h2 w2 mr3" href="${c.links.github}" title="GitHub">GitHub</a>
+          <a class="link hover-silver near-black dib v-mid h2 w2 mr3" href="${c.company.url}" title="${c.company.name} at Bolagsverket"><img src="${c.company.logo}" alt="${c.company.name}"></a>
+          <a class="link hover-silver near-black dib v-mid mr3" href="${c.links.linkedin}" title="LinkedIn">LinkedIn</a>
+          <a class="link near-black hover-silver dib v-mid mr3" href="${c.links.github}" title="GitHub">GitHub</a>
         </footer>
       </article>
     </div>

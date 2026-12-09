@@ -616,3 +616,19 @@ footer {
   .footer-inner { flex-direction: column; gap: 20px; align-items: flex-start; padding: 32px; }
   .footer-info { text-align: left; }
 }
+
+/* ── Mobile fixes ── */
+.hero-right img { object-position: 100% 55%; }
+.footer-info { color: rgba(244,239,230,0.5); }
+@media (max-width: 860px) {
+  .hero-right { height: auto; aspect-ratio: 4 / 3; }
+  .hero-years-label, .bio-aside-label { font-size: 10px; }
+}
+@media (max-width: 400px) {
+  .hero-left, .section-inner { padding-left: 20px; padding-right: 20px; }
+  .footer-inner { padding: 28px 20px; }
+}
+@media (max-width: 480px) {
+  .hero-cta { max-width: 100%; padding: 12px 18px; letter-spacing: 0.14em; }
+  .hero-provenance { letter-spacing: 0.2em; }
+}
