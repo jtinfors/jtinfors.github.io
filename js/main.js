@@ -1,7 +1,10 @@
-// Picks a random theme on every page load and renders content.json with it.
-// Force a specific theme with ?theme=<name>, e.g. https://jenstinfors.com/?theme=brutalist
+// Renders content.json with the site design (the "workshop" theme).
+// Older themes can still be previewed with ?theme=<name>, e.g. https://jenstinfors.com/?theme=brutalist
+
+export const DEFAULT_THEME = 'workshop';
 
 export const THEMES = [
+  'workshop',
   'classic',
   'brutalist',
   'editorial',
@@ -17,7 +20,7 @@ export const THEMES = [
 function pickTheme() {
   const requested = new URLSearchParams(location.search).get('theme');
   if (THEMES.includes(requested)) return requested;
-  return THEMES[Math.floor(Math.random() * THEMES.length)];
+  return DEFAULT_THEME;
 }
 
 function addStylesheet(href) {
@@ -47,7 +50,6 @@ async function boot() {
   document.body.innerHTML = theme.render(content);
   theme.init?.(content);
   document.documentElement.classList.add('ready');
-  console.info(`Theme: ${name} — try ?theme=${THEMES.join('|')}`);
 }
 
 boot().catch((err) => {
