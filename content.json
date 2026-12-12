@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Jens Tinfors | AI creative technologist",
-    "description": "Jens Tinfors – AI creative technologist based in Sweden with 25+ years as a senior fullstack developer.",
+    "description": "Jens Tinfors – AI creative technologist based in Sweden with 25+ years as a senior full-stack developer.",
     "domain": "jenstinfors.com"
   },
   "name": { "first": "Jens", "last": "Tinfors", "full": "Jens Tinfors" },
@@ -17,8 +17,8 @@
     "logo": "images/mosshoken.png"
   },
   "intro": [
-    "Hi! I&#39;m Jens Tinfors, an AI creative technologist based in Sweden. I spent 25+ years as a senior fullstack developer building production systems, from startups to platforms used by millions. Today I focus on building with AI and putting it to work in real products and development workflows.",
-    "My background is in React, Next.js and JavaScript, as well as mobile development with SwiftUI and Jetpack Compose. That full-stack experience is what I bring to AI work: knowing how to turn a promising model into a reliable, shippable product. A strong sense of ownership and curiosity for the full product still draws me across the entire tech stack <i>(see Curriculum Vitae below)</i>.",
+    "Hi! I&#39;m Jens Tinfors, an AI creative technologist based in Sweden. I spent 25+ years as a senior full-stack developer building production systems, from startups to platforms used by millions. Today I focus on AI: building real products with it and using it to change how software gets made.",
+    "My background is in React, Next.js and JavaScript, as well as mobile development with SwiftUI and Jetpack Compose. Beyond the code, I also know the machinery behind it: what it takes to get an app or website to its users, and to keep it fast, secure and reliable when millions of people use it at once. That full-stack experience is what I bring to working with AI: knowing how to prompt agents well and how to judge whether what they produce is actually good. A strong sense of ownership and curiosity for the full product still draws me across the entire tech stack <i>(see Curriculum Vitae below)</i>.",
     "I prioritize pragmatic, maintainable solutions that deliver value quickly. User impact over technical elegance: good engineering matters, but making a difference for end-users matters more. I also believe a collaborative, high-energy team culture is just as important as the technical work itself."
   ],
   "quote": "User impact over technical elegance: good engineering matters, but making a difference for end-users matters more.",
@@ -58,7 +58,7 @@
         "logo": "images/svtbarn.png",
         "start": "2017",
         "end": "2024",
-        "description": "Senior fullstack developer at SVT Barn for 7+ years, building streaming features for one of Sweden's most-used children's platforms. Product owner of an internal A/B testing tool adopted across SVT. Stack: React, CSS Modules, Akamai, iOS (Swift), and Android (Kotlin)."
+        "description": "Senior full-stack developer at SVT Barn for 7+ years, building streaming features for one of Sweden's most-used children's platforms. Product owner of an internal A/B testing tool adopted across SVT. Stack: React, CSS Modules, Akamai, iOS (Swift), and Android (Kotlin)."
       },
       {
         "company": "Beamon People",
