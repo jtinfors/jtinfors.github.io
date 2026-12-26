@@ -1,0 +1,125 @@
+/* Utsikt — house page on top of themes/workshop/style.css. */
+.house-hero { min-height: 0; }
+.house-hero .hero-grain { right: -360px; top: -400px; }
+.topbar-links a[lang] { text-decoration: underline; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--barn); outline-offset: 3px; }
+
+.house-intro {
+  position: relative;
+  max-width: var(--max); width: 100%; margin: 0 auto;
+  padding: clamp(36px, 5vw, 64px) 0 28px;
+  display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px 56px; align-items: end;
+}
+.house-intro h1 { font-size: clamp(44px, 6.6vw, 96px); line-height: 0.94; letter-spacing: -0.03em; text-wrap: balance; }
+.house-lead { margin: 0 0 18px; font-size: 19px; text-wrap: pretty; }
+
+/* ---------- 3D viewer ---------- */
+.viewer { position: relative; max-width: var(--max); width: 100%; margin: 0 auto; padding-bottom: 32px; }
+.stage { position: relative; height: clamp(380px, 62vh, 700px); border-radius: var(--radius); overflow: hidden; cursor: grab; }
+.stage::before {
+  content: ''; position: absolute; inset: 0; opacity: 0; transition: opacity .9s ease;
+  background: linear-gradient(var(--walnut-2), #7A3A26 45%, var(--tomato) 78%, var(--mustard));
+}
+.stage.evening::before { opacity: 1; }
+.stage:active { cursor: grabbing; }
+.stage canvas { position: absolute; inset: 0; display: block; }
+.stage-note { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; }
+.stage figure { position: relative; margin: 0; height: 100%; display: flex; flex-direction: column; align-items: center; gap: 12px; cursor: auto; }
+.stage figure img { min-height: 0; flex: 1; object-fit: contain; border-radius: var(--radius); }
+.failed .viewer-bar, .failed > .label { display: none; }
+.size-tag {
+  position: absolute; left: 0; top: 0; z-index: 1;
+  padding: 4px 10px; border-radius: 999px;
+  background: var(--walnut); color: var(--birch);
+  font-family: var(--mono); font-size: 14px; white-space: nowrap; pointer-events: none;
+}
+.size-tag[hidden] { display: none; }
+.viewer-bar { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin: 16px 0 14px; }
+.tools-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.zoom { display: flex; gap: 8px; flex: none; }
+.tool {
+  min-height: 46px; padding: 10px 20px;
+  border: 2px solid var(--oak); border-radius: 999px;
+  background: var(--paper); color: var(--walnut);
+  font: 600 16px/1.2 var(--sans); cursor: pointer;
+}
+.tool:hover { border-color: var(--walnut); }
+.tool.on { background: var(--robin); border-color: var(--robin); }
+.tool.on:hover { border-color: var(--walnut); }
+.tool-icon { width: 46px; padding: 0; display: grid; place-items: center; }
+.tool-icon svg { width: 20px; height: 20px; }
+
+/* ---------- Pictures ---------- */
+.views { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px 24px; }
+.view { margin: 0; grid-column: span 5; }
+.view-west, .view-living { grid-column: 1 / -1; }
+.view-living { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+.view-patio { grid-column: span 7; }
+.view img { width: 100%; height: clamp(300px, 34vw, 460px); object-fit: cover; border-radius: var(--radius); }
+.view-west img { height: auto; aspect-ratio: 21 / 9; }
+.view-living img { height: auto; aspect-ratio: 4 / 3; }
+.view h3 { font-size: 28px; margin: 18px 0 6px; }
+.view-living h3 { font-size: clamp(30px, 3.2vw, 42px); }
+.view p { margin: 0; max-width: 58ch; }
+.house-note { margin: 32px 0 0; max-width: 62ch; color: var(--grain); font-size: 15px; }
+
+/* ---------- Floor plan ---------- */
+.plan { position: relative; }
+.plan img { width: 100%; border-radius: var(--radius); }
+.dot {
+  display: grid; place-items: center; flex: none;
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--mustard); color: var(--walnut);
+  font: 500 15px/1 var(--mono);
+}
+.plan .dot { position: absolute; transform: translate(-50%, -50%); }
+.plan-compass { margin: 16px 0 0; }
+.rooms { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; }
+.rooms li { display: flex; gap: 16px; padding: 14px 0; border-bottom: 2px solid var(--edge); }
+.rooms strong { display: block; }
+
+/* ---------- Size: if you could measure it, set it in mono ---------- */
+.cutlist { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; }
+.cutlist div { padding: 16px 0; border-bottom: 2px solid var(--edge); }
+.cutlist dt { color: var(--grain); font-size: 15px; }
+.cutlist dd { margin: 2px 0 0; font-family: var(--mono); font-size: clamp(17px, 1.7vw, 20px); line-height: 1.4; }
+
+/* ---------- Shavings, before and ask ---------- */
+.shavings-lead { margin: -12px 0 36px; max-width: 58ch; font-size: 19px; }
+.cuts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 48px; }
+.cuts h3 { font-size: 28px; margin-bottom: 10px; text-wrap: balance; }
+.cuts p { margin: 0; }
+.before { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px 56px; padding: clamp(28px, 4vw, 52px); }
+.before h2, .ask h2 { font-size: clamp(36px, 4.4vw, 56px); line-height: 1; margin-top: 12px; text-wrap: balance; }
+.before p { margin: 0 0 1em; font-size: 18px; }
+.before p:last-child { margin: 0; }
+.ask { padding: clamp(28px, 4vw, 52px); }
+.ask h2 { max-width: 12em; }
+.ask p { margin: 18px 0 28px; max-width: 48ch; font-size: 19px; }
+.ask > :not(.shaving) { position: relative; }
+.button {
+  display: inline-block; min-height: 54px; padding: 15px 30px; border: 0; border-radius: 999px;
+  background: var(--walnut); color: var(--birch); font: 600 18px/1.35 var(--sans); text-decoration: none; cursor: pointer;
+}
+.button:hover { background: var(--walnut-2); color: var(--birch); }
+.card-mustard :focus-visible { outline-color: var(--walnut); }
+
+@media (max-width: 860px) {
+  .house-intro, .view-living, .rooms, .cutlist, .cuts, .before { grid-template-columns: minmax(0, 1fr); }
+  .view, .view-west, .view-living, .view-patio { grid-column: 1 / -1; }
+  .view-living { gap: 0; }
+  .view img, .view-west img { height: auto; aspect-ratio: 4 / 3; }
+  .view h3, .view-living h3 { font-size: 28px; }
+  .topbar-links .wide, .house-hero .shaving { display: none; }
+}
+@media (max-width: 560px) {
+  .house-hero .hero-grain { right: -270px; top: -270px; }
+  .stage { height: 280px; }
+  .viewer-bar { flex-direction: column-reverse; }
+  .zoom { align-self: flex-end; }
+  .tools-row { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .tools-row .tool { padding: 10px 12px; }
+  .plan .dot { width: 22px; height: 22px; font-size: 12px; }
+  .ask .shaving { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .stage::before { transition: none; } }

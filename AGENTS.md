@@ -26,6 +26,22 @@ Themes: `workshop` (default, the brand design), `classic` (original gold header 
 
 To add a theme: create `themes/<name>/theme.js` + `style.css` and add the name to `THEMES` in `js/main.js` (set `DEFAULT_THEME` to make it the live design).
 
+## Product page: Kol
+
+`kol/` is a standalone page for the Kol dresser at `/kol/` (Swedish: `/kol/?lang=sv`). It uses the `workshop` theme's stylesheet and imports its brand graphics (`mark`, `shaving`, `endGrain`, `dovetail`, `rule`, `label`, `stamp`), so keep those exports.
+
+- `kol/content.json` — all text in English and Swedish, plus `shop`: `priceSek`, `deliveryWeeks`, `paymentLink` (a Stripe Payment Link), `termsUrl`, `privacyUrl`. Until both the price and the payment link are set, the page shows an "Ask about Kol" button that uses `cta.url` from the main `content.json`.
+- `kol/page.js` — renders the page. `kol/viewer.js` — the three.js viewer (three.js loads from jsDelivr through the import map in `kol/index.html`).
+- `kol/kol.glb` — the 3D model; each part is a named node. `kol/images/` — pictures rendered from that model.
+
+## House page: Utsikt
+
+`utsikt/` is a standalone concept page for the 4 × 10 m house at `/utsikt/` (Swedish: `/utsikt/?lang=sv`), built like the Kol page and using the same brand graphics from the `workshop` theme.
+
+- `utsikt/content.json` — all text in English and Swedish. `plan.rooms[].at` is each number's place on the floor plan, in percent from the left and top. The "Ask" button uses `cta.url` from the main `content.json`.
+- `utsikt/page.js` — renders the page. `utsikt/viewer.js` — the three.js viewer (doors, roof, evening light, sizes).
+- `utsikt/utsikt.glb` — the 3D model, with one node for the house, one for the roof and one per door. `utsikt/images/` — pictures rendered from that model.
+
 ## Local development
 
-ES modules and `fetch` need HTTP (not `file://`): run `python3 -m http.server` and open `http://localhost:8000/?theme=<name>`.
+ES modules and `fetch` need HTTP (not `file://`): run `python3 -m http.server` and open `http://localhost:8000/?theme=<name>`, `http://localhost:8000/kol/` or `http://localhost:8000/utsikt/`.

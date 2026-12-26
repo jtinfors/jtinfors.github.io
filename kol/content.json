@@ -1,0 +1,153 @@
+{
+  "shop": {
+    "priceSek": null,
+    "deliveryWeeks": null,
+    "paymentLink": null,
+    "termsUrl": null,
+    "privacyUrl": null
+  },
+  "en": {
+    "title": "Kol, a black pine dresser | Tinfors Creative",
+    "nav": { "built": "How it’s built", "size": "Size", "order": "Order" },
+    "hero": {
+      "heading": "Kol, a black pine dresser",
+      "lead": "Two full-width drawers and no handles. You reach behind the top edge and pull. Kol is Swedish for charcoal.",
+      "wink": "Go on, <em>open a drawer.</em>"
+    },
+    "viewer": {
+      "label": "3D model of the dresser. Drag to spin it, or use the left and right arrow keys. The buttons below open the drawers.",
+      "hint": "Drag to spin · Click a drawer to open it",
+      "loading": "Fetching the 3D model",
+      "failed": "The 3D model wouldn’t load, so here’s a picture instead.",
+      "failedAlt": "The black dresser with its upper drawer open, showing pale pine inside",
+      "upper": ["Open upper drawer", "Close upper drawer"],
+      "lower": ["Open lower drawer", "Close lower drawer"],
+      "apart": ["Take it apart", "Put it together"],
+      "sizes": ["Show size", "Hide size"],
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "reset": "Reset the view"
+    },
+    "built": {
+      "label": "How it’s built",
+      "heading": "Look closer at the corners",
+      "items": [
+        { "image": "corner", "alt": "Close-up of the top corner, where the top and side meet at 45 degrees", "title": "Corners cut at 45°", "text": "The top, sides and bottom meet at an angle, so the grain folds around the corner. Five loose tenons hide inside each one." },
+        { "image": "box", "alt": "Close-up of a drawer corner with box joints in pale pine", "title": "Box-jointed drawers", "text": "Fingers 20 mm wide lock the drawer corners together. The pine inside is left pale, under clear lacquer." },
+        { "image": "groove", "alt": "The drawer front seen from its end, with a rounded groove behind the top edge", "title": "A grip along the whole edge", "text": "A routed groove runs behind the top of each front. Pull wherever your hand lands." }
+      ],
+      "note": "These pictures are drawn from the 3D model. Pine does its own thing, so the grain and knots will differ on a real one."
+    },
+    "size": {
+      "label": "Size and material",
+      "heading": "The cut list, more or less",
+      "rows": [
+        ["Outside", "110 × 38 × 80 cm"],
+        ["Inside each drawer", "100 × 31 × 26 cm"],
+        ["Drawer travel", "35 cm, soft-close"],
+        ["Weight", "About 42 kg, estimated"],
+        ["Outside finish", "18 mm pine, stained black"],
+        ["Drawers", "Pale pine, birch plywood bottoms"]
+      ],
+      "order": "Width × depth × height"
+    },
+    "wall": {
+      "label": "Before you fill it",
+      "heading": "Kol has to be fixed to the wall",
+      "text": [
+        "It’s only 38 cm deep. Standing loose, it can tip forward when both drawers are open, even when they’re empty. So screw it to the wall before you put anything in it.",
+        "There are two holes for this in the rear rail, hidden behind the upper drawer. The screws and plugs have to suit your wall.",
+        "Never let children climb on the drawers or hang from them."
+      ]
+    },
+    "order": {
+      "label": "Order",
+      "price": "Price",
+      "vat": "including VAT",
+      "onRequest": "On request",
+      "delivery": "Delivery",
+      "weeks": "About {n} weeks",
+      "ask": "Want one? Let’s talk.",
+      "askButton": "Ask about Kol",
+      "buy": "Take Kol home",
+      "buyButton": "Buy Kol",
+      "confirm": "I understand that Kol must be screwed to the wall before it’s used.",
+      "confirmError": "Tick the box about the wall first.",
+      "secure": "You pay through Stripe.",
+      "terms": "Terms of sale",
+      "privacy": "Privacy policy"
+    }
+  },
+  "sv": {
+    "title": "Kol, en svart byrå i furu | Tinfors Creative",
+    "nav": { "built": "Så är den byggd", "size": "Mått", "order": "Beställ" },
+    "hero": {
+      "heading": "Kol, en svart byrå i furu",
+      "lead": "Två lådor i full bredd och inga handtag. Du tar tag bakom överkanten och drar.",
+      "wink": "Kom igen, <em>dra ut en låda.</em>"
+    },
+    "viewer": {
+      "label": "3D-modell av byrån. Dra för att snurra, eller använd vänster och höger piltangent. Knapparna nedanför öppnar lådorna.",
+      "hint": "Dra för att snurra · Klicka på en låda för att öppna",
+      "loading": "Hämtar 3D-modellen",
+      "failed": "3D-modellen gick inte att ladda, så här kommer en bild i stället.",
+      "failedAlt": "Den svarta byrån med övre lådan öppen och ljus furu på insidan",
+      "upper": ["Öppna övre lådan", "Stäng övre lådan"],
+      "lower": ["Öppna nedre lådan", "Stäng nedre lådan"],
+      "apart": ["Ta isär", "Sätt ihop"],
+      "sizes": ["Visa mått", "Dölj mått"],
+      "zoomIn": "Zooma in",
+      "zoomOut": "Zooma ut",
+      "reset": "Återställ vyn"
+    },
+    "built": {
+      "label": "Så är den byggd",
+      "heading": "Kika närmare på hörnen",
+      "items": [
+        { "image": "corner", "alt": "Närbild på övre hörnet, där ovansidan och sidan möts i 45 grader", "title": "Hörn i 45°", "text": "Ovansidan, sidorna och botten möts i vinkel, så att ådringen viker sig runt hörnet. Fem lösa tappar gömmer sig i varje hörn." },
+        { "image": "box", "alt": "Närbild på ett lådhörn med fingersinkor i ljus furu", "title": "Fingersinkade lådor", "text": "Lådhörnen låses ihop av 20 mm breda fingrar. Furun på insidan får vara ljus, under klarlack." },
+        { "image": "groove", "alt": "Lådfronten sedd från änden, med ett rundat spår bakom överkanten", "title": "Grepp längs hela kanten", "text": "Ett fräst spår löper bakom överkanten på varje front. Dra där handen råkar hamna." }
+      ],
+      "note": "Bilderna är ritade från 3D-modellen. Furu gör som den vill, så ådring och kvistar ser annorlunda ut på en riktig byrå."
+    },
+    "size": {
+      "label": "Mått och material",
+      "heading": "Kaplistan, på ett ungefär",
+      "rows": [
+        ["Yttermått", "110 × 38 × 80 cm"],
+        ["Varje låda invändigt", "100 × 31 × 26 cm"],
+        ["Lådorna går ut", "35 cm, mjukstängande"],
+        ["Vikt", "Cirka 42 kg, beräknad"],
+        ["Utsida", "18 mm furu, svartbetsad"],
+        ["Lådor", "Ljus furu, botten i björkplywood"]
+      ],
+      "order": "Bredd × djup × höjd"
+    },
+    "wall": {
+      "label": "Innan du fyller den",
+      "heading": "Kol måste sitta fast i väggen",
+      "text": [
+        "Den är bara 38 cm djup. Om den står löst kan den tippa framåt när båda lådorna är öppna, även när de är tomma. Skruva därför fast den innan du lägger något i den.",
+        "Det finns två hål för det i den bakre listen, dolda bakom övre lådan. Skruv och plugg måste passa din vägg.",
+        "Låt aldrig barn klättra på eller hänga i lådorna."
+      ]
+    },
+    "order": {
+      "label": "Beställ",
+      "price": "Pris",
+      "vat": "inklusive moms",
+      "onRequest": "På förfrågan",
+      "delivery": "Leverans",
+      "weeks": "Cirka {n} veckor",
+      "ask": "Vill du ha en? Hör av dig.",
+      "askButton": "Fråga om Kol",
+      "buy": "Ta hem Kol",
+      "buyButton": "Köp Kol",
+      "confirm": "Jag förstår att Kol måste skruvas fast i väggen innan den används.",
+      "confirmError": "Kryssa i rutan om väggen först.",
+      "secure": "Du betalar via Stripe.",
+      "terms": "Köpvillkor",
+      "privacy": "Integritetspolicy"
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "en": {
+    "title": "Utsikt, a small house facing the sunset | Tinfors Creative",
+    "nav": { "look": "Look inside", "plan": "Floor plan", "ask": "Ask" },
+    "hero": {
+      "heading": "Utsikt, a small house facing the sunset",
+      "lead": "Four metres by ten, and one long side is all glass. Utsikt is Swedish for view, and the whole house is turned towards it.",
+      "wink": "Go on, <em>take the roof off.</em>"
+    },
+    "viewer": {
+      "label": "3D model of the house. Drag to spin it, or use the left and right arrow keys. The buttons below open the doors and take off the roof.",
+      "hint": "Drag to spin · Click a door to open it",
+      "loading": "Fetching the 3D model",
+      "failed": "The 3D model wouldn’t load, so here’s a picture instead.",
+      "failedAlt": "The house in evening light, with its long glass side facing a wide timber deck",
+      "doors": ["Open the doors", "Close the doors"],
+      "roof": ["Take off the roof", "Put the roof back"],
+      "evening": ["Make it evening", "Make it day"],
+      "sizes": ["Show size", "Hide size"],
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "reset": "Reset the view"
+    },
+    "look": {
+      "label": "Look inside",
+      "heading": "Come in, mind the step",
+      "items": [
+        { "image": "west", "alt": "The long west side of the house at sunset, with floor-to-ceiling glass, an oak door and a low timber deck", "title": "The whole west side is glass", "text": "It runs from floor to ceiling, almost end to end. The front door is oak and sits right in among it all." },
+        { "image": "living", "alt": "Living room with a sofa, a black wood stove against a stone chimney, and a glass wall open to the deck", "title": "One room for nearly everything", "text": "You cook, eat and doze off in the same place, under a pine ceiling that’s open to the ridge. The stove keeps the stone end of the room warm." },
+        { "image": "bedroom", "alt": "Small pine-panelled bedroom with a double bed under a low window", "title": "A bedroom just big enough", "text": "There’s a 160 cm bed at the south end, and a glass door of its own. You can be out on the deck before you’re properly awake." },
+        { "image": "patio", "alt": "The north end of the house, with double glass doors open to a stone patio with a table and benches", "title": "A patio for the north end", "text": "The double doors open onto natural stone, with room for a long table. It’s the spot to escape to when the deck gets too hot." }
+      ],
+      "note": "These pictures are drawn from the 3D model. The house is drawn to the millimetre. The lake, the hills and the pines are made up."
+    },
+    "plan": {
+      "label": "Floor plan",
+      "heading": "Ten metres, end to end",
+      "alt": "The house seen from above without its roof: patio to the left, then living room and kitchen, bathroom and hall, and the bedroom to the right. The deck runs along the bottom.",
+      "compass": "← North · The view is at the bottom, to the west",
+      "rooms": [
+        { "at": [33.8, 47.3], "name": "Living room", "text": "Wood stove, sofa and a sliding glass wall. About 17 m² with the kitchen." },
+        { "at": [48.2, 20], "name": "Kitchen", "text": "One long worktop along the back wall, with a table in front." },
+        { "at": [72, 45], "name": "Hall", "text": "You step straight in from the deck. There’s a bench for your boots." },
+        { "at": [68.6, 21], "name": "Bathroom", "text": "Shower, toilet and washing machine in about 3 m²." },
+        { "at": [83.8, 43.5], "name": "Bedroom", "text": "About 8 m², with its own way out to the deck." },
+        { "at": [70.5, 79], "name": "Deck", "text": "Ten metres long, 27 cm off the ground, one step down to the grass." },
+        { "at": [5, 13], "name": "Patio", "text": "Three metres of natural stone outside the north doors." }
+      ]
+    },
+    "size": {
+      "label": "Size and material",
+      "heading": "The cut list, more or less",
+      "rows": [
+        ["Outside", "4 × 10 m"],
+        ["Floor space inside", "About 33 m²"],
+        ["Ridge above the ground", "3.94 m"],
+        ["Highest ceiling", "About 3.2 m"],
+        ["Frame", "Timber, with two steel frames in the glass side"],
+        ["Outside walls", "Heat-treated pine and granite"],
+        ["Inside", "Pine walls and ceiling, oak floor"],
+        ["Roof", "Dark sheet metal, 16 solar panels, about 7 kW"]
+      ]
+    },
+    "before": {
+      "label": "Before you fetch the saw",
+      "heading": "Utsikt is an idea, not a building kit",
+      "text": [
+        "Nobody has built it yet. A structural engineer has to go through the frame, the foundation, the snow and the wind first. Insulation, wiring and plumbing aren’t drawn.",
+        "In Sweden, 40 m² is too big to build without a permit where there’s a detaljplan, a local zoning plan. Elsewhere the limit is 50 m², with a few more conditions. Your municipality knows what applies to you."
+      ]
+    },
+    "ask": {
+      "label": "From the bench",
+      "heading": "Got a view that needs a house?",
+      "text": "Or something else you’d like to spin around before it exists? Tell me about it, and let’s see what it wants to be.",
+      "button": "Ask about Utsikt"
+    }
+  },
+  "sv": {
+    "title": "Utsikt, ett litet hus mot solnedgången | Tinfors Creative",
+    "nav": { "look": "Titta in", "plan": "Planlösning", "ask": "Fråga" },
+    "hero": {
+      "heading": "Utsikt, ett litet hus mot solnedgången",
+      "lead": "Fyra gånger tio meter, och ena långsidan är bara glas. Hela huset är vänt mot det du vill titta på.",
+      "wink": "Kom igen, <em>lyft av taket.</em>"
+    },
+    "viewer": {
+      "label": "3D-modell av huset. Dra för att snurra, eller använd vänster och höger piltangent. Knapparna nedanför öppnar dörrarna och lyfter av taket.",
+      "hint": "Dra för att snurra · Klicka på en dörr för att öppna",
+      "loading": "Hämtar 3D-modellen",
+      "failed": "3D-modellen gick inte att ladda, så här kommer en bild i stället.",
+      "failedAlt": "Huset i kvällsljus, med den långa glassidan mot ett brett trädäck",
+      "doors": ["Öppna dörrarna", "Stäng dörrarna"],
+      "roof": ["Lyft av taket", "Lägg på taket"],
+      "evening": ["Gör det till kväll", "Gör det till dag"],
+      "sizes": ["Visa mått", "Dölj mått"],
+      "zoomIn": "Zooma in",
+      "zoomOut": "Zooma ut",
+      "reset": "Återställ vyn"
+    },
+    "look": {
+      "label": "Titta in",
+      "heading": "Kom in, akta trappsteget",
+      "items": [
+        { "image": "west", "alt": "Husets långa västsida i solnedgång, med glas från golv till tak, en ekdörr och ett lågt trädäck", "title": "Hela västsidan är glas", "text": "Från golv till tak och nästan från ände till ände. Ytterdörren är av ek och sitter mitt i alltihop." },
+        { "image": "living", "alt": "Vardagsrum med soffa, svart vedkamin mot en stenskorsten och en glasvägg öppen mot däcket", "title": "Ett rum för nästan allt", "text": "Du lagar mat, äter och somnar till på samma ställe, under ett furutak som är öppet ända upp till nock. Kaminen värmer rummets stenände." },
+        { "image": "bedroom", "alt": "Litet sovrum med furupanel och en dubbelsäng under ett lågt fönster", "title": "Ett sovrum som är lagom", "text": "En 160-säng i södra änden och en egen glasdörr. Du hinner ut på däcket innan du har vaknat ordentligt." },
+        { "image": "patio", "alt": "Husets norra gavel, med dubbla glasdörrar öppna mot en stenlagd uteplats med bord och bänkar", "title": "En uteplats i norr", "text": "Pardörrarna öppnas mot natursten, med plats för ett långbord. Hit flyr du när det blir för varmt på däcket." }
+      ],
+      "note": "Bilderna är ritade från 3D-modellen. Huset är ritat på millimetern. Sjön, bergen och tallarna är påhittade."
+    },
+    "plan": {
+      "label": "Planlösning",
+      "heading": "Tio meter från ände till ände",
+      "alt": "Huset uppifrån utan tak: uteplats till vänster, sedan vardagsrum och kök, badrum och hall, och sovrummet till höger. Däcket löper längs nederkanten.",
+      "compass": "← Norr · Utsikten är nedåt, mot väster",
+      "rooms": [
+        { "at": [33.8, 47.3], "name": "Vardagsrum", "text": "Vedkamin, soffa och skjutbar glasvägg. Cirka 17 m² ihop med köket." },
+        { "at": [48.2, 20], "name": "Kök", "text": "En lång bänk längs bakväggen, med matbordet framför." },
+        { "at": [72, 45], "name": "Hall", "text": "Du kliver rakt in från däcket. Det finns en bänk att ta av sig skorna på." },
+        { "at": [68.6, 21], "name": "Badrum", "text": "Dusch, toalett och tvättmaskin på cirka 3 m²." },
+        { "at": [83.8, 43.5], "name": "Sovrum", "text": "Cirka 8 m², med egen väg ut på däcket." },
+        { "at": [70.5, 79], "name": "Däck", "text": "Tio meter långt, 27 cm över marken, ett trappsteg ner till gräset." },
+        { "at": [5, 13], "name": "Uteplats", "text": "Tre meter natursten utanför dörrarna i norr." }
+      ]
+    },
+    "size": {
+      "label": "Mått och material",
+      "heading": "Kaplistan, på ett ungefär",
+      "rows": [
+        ["Yttermått", "4 × 10 m"],
+        ["Golvyta inne", "Cirka 33 m²"],
+        ["Nock över mark", "3,94 m"],
+        ["Högsta takhöjd", "Cirka 3,2 m"],
+        ["Stomme", "Trä, med två stålramar i glassidan"],
+        ["Ytterväggar", "Värmebehandlad furu och granit"],
+        ["Inne", "Väggar och tak i furu, golv i ek"],
+        ["Tak", "Mörk plåt, 16 solpaneler, cirka 7 kW"]
+      ]
+    },
+    "shavings": {
+      "label": "Spån",
+      "heading": "Tre saker som blev fel först",
+      "lead": "Jag beskrev huset för en AI och den byggde modellen. Sedan letade vi efter sätt som någon kunde göra sig illa på, och hittade några.",
+      "items": [
+        { "title": "Garderoben stod i vägen", "text": "Den stod framför sovrummets glasdörr, som är vägen ut om det brinner. Garderoben fick flytta." },
+        { "title": "Skorstenen kramade furun", "text": "Sten som blir varm låg nästan an mot trä som brinner. Nu är det minst 11 cm emellan, och brandskiva där det förut var panel." },
+        { "title": "Glas är en dålig livvakt", "text": "En vägg av fönster kan inte hålla ett hus rakt när det blåser. Två smala stålramar bredvid ytterdörren är tänkta att göra det jobbet." }
+      ]
+    },
+    "before": {
+      "label": "Innan du hämtar sågen",
+      "heading": "Utsikt är en idé, inte en byggsats",
+      "text": [
+        "Ingen har byggt det än. En konstruktör måste först gå igenom stommen, grunden, snön och vinden. Isolering, el och rör är inte ritade.",
+        "40 m² är för stort för att bygga utan bygglov inom detaljplan. Utanför detaljplan går gränsen vid 50 m², med några villkor till. Din kommun vet vad som gäller för dig."
+      ]
+    },
+    "ask": {
+      "label": "Från bänken",
+      "heading": "Har du en utsikt som saknar hus?",
+      "text": "Eller något annat du vill kunna snurra på innan det finns? Berätta, så ser vi vad det vill bli.",
+      "button": "Fråga om Utsikt"
+    }
+  }
+}

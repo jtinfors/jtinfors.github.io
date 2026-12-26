@@ -5,20 +5,20 @@ import { each, period, fact, since, ICONS } from '../../js/shared.js';
 export const fonts = ['https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Instrument+Sans:wght@400..700&display=swap'];
 
 // The curl: a lowercase t whose crossbar lifts off like a hand-plane shaving.
-const mark = ({ stem = 'var(--walnut)', curl = 'var(--tomato)', label = '', cls = 'mark' } = {}) => `
+export const mark = ({ stem = 'var(--walnut)', curl = 'var(--tomato)', label = '', cls = 'mark' } = {}) => `
   <svg class="${cls}" viewBox="14 -4 128 142" ${label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'}>
     <path d="M50 22 V98 Q50 126 78 126 H90" fill="none" stroke="${stem}" stroke-width="16" stroke-linecap="round"/>
     <path d="M24 56 H100 C124 56 136 34 128 18 C120 2 96 0 86 14 C78 26 86 40 100 38 C110 36 112 24 104 20" fill="none" stroke="${curl}" stroke-width="12" stroke-linecap="round"/>
   </svg>`;
 
 // A single shaving, cut from the curl. Scattered, never in a grid.
-const shaving = (color, style) => `
+export const shaving = (color, style) => `
   <svg class="shaving" aria-hidden="true" viewBox="0 0 60 50" style="${style}">
     <path d="M4 40 H30 C46 40 54 26 48 14 C42 4 28 4 24 14 C20 22 28 30 36 26" fill="none" stroke="${color}" stroke-width="6" stroke-linecap="round"/>
   </svg>`;
 
 // End grain: rings sit slightly off-centre so they never look machined.
-const endGrain = (cls) => `
+export const endGrain = (cls) => `
   <svg class="${cls}" aria-hidden="true" viewBox="0 0 520 520">
     <g fill="none" stroke="currentColor" stroke-width="3">
       <ellipse cx="260" cy="260" rx="22" ry="18"/><ellipse cx="256" cy="262" rx="52" ry="44"/>
@@ -28,10 +28,10 @@ const endGrain = (cls) => `
     </g>
   </svg>`;
 
-const dovetail = (cls = '') => `<div class="dovetail ${cls}" aria-hidden="true"></div>`;
+export const dovetail = (cls = '') => `<div class="dovetail ${cls}" aria-hidden="true"></div>`;
 
 // The rule: a tape-measure edge; the orange notch marks where we are.
-const rule = () => `
+export const rule = () => `
   <svg class="rule" aria-hidden="true">
     <defs><pattern id="ruler" width="50" height="56" patternUnits="userSpaceOnUse">
       <line x1="1" y1="20" x2="1" y2="52" stroke="#2A1E16" stroke-width="2"/>
@@ -46,10 +46,10 @@ const rule = () => `
     <polygon points="18,0 38,0 28,14" fill="#E0552F"/>
   </svg>`;
 
-const label = (text) => `<div class="label">${text}</div>`;
+export const label = (text) => `<div class="label">${text}</div>`;
 
 // Maker's mark stamp, used as the sign-off in the footer.
-const stamp = (c) => `
+export const stamp = (c) => `
   <svg class="stamp" role="img" aria-label="${c.company.name} maker's mark" viewBox="0 0 180 180">
     <defs><path id="stampRing" d="M90,90 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/></defs>
     <circle cx="90" cy="90" r="84" fill="none" stroke="currentColor" stroke-width="3"/>
