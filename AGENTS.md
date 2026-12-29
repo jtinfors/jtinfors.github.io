@@ -42,6 +42,15 @@ To add a theme: create `themes/<name>/theme.js` + `style.css` and add the name t
 - `utsikt/page.js` — renders the page. `utsikt/viewer.js` — the three.js viewer (doors, roof, evening light, sizes).
 - `utsikt/utsikt.glb` — the 3D model, with one node for the house, one for the roof and one per door. `utsikt/images/` — pictures rendered from that model.
 
+## Apartment page: Lägenhet 1202
+
+`lagenhet/` is a standalone page for an 85 m² apartment at `/lagenhet/` (Swedish: `/lagenhet/?lang=sv`), built like the Utsikt page and using the same brand graphics from the `workshop` theme.
+
+- `lagenhet/content.json` — all text in English and Swedish. `plan.rooms[].at` is each number's place on the floor plan, in percent from the left and top. The "Ask" button uses `cta.url` from the main `content.json`.
+- `lagenhet/page.js` — renders the page, including the empty/furnished picture sliders. `lagenhet/viewer.js` — the three.js viewer (from above, or walking around inside).
+- `lagenhet/model/` — `lagenhet.glb` with one node per group and room, the baked light as `light-*.webp`, the view through the windows, and `rooms.json` with the room outlines and the boxes you cannot walk through. The baked light only fits this exact model, so replace them together.
+- `lagenhet/viewer.js` changes two of three.js's own shaders. If a new three.js version words them differently, the page shows a picture instead of the model, so test it after changing the version.
+
 ## Local development
 
-ES modules and `fetch` need HTTP (not `file://`): run `python3 -m http.server` and open `http://localhost:8000/?theme=<name>`, `http://localhost:8000/kol/` or `http://localhost:8000/utsikt/`.
+ES modules and `fetch` need HTTP (not `file://`): run `python3 -m http.server` and open `http://localhost:8000/?theme=<name>`, `http://localhost:8000/kol/`, `http://localhost:8000/utsikt/` or `http://localhost:8000/lagenhet/`.

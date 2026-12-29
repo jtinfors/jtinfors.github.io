@@ -1,0 +1,168 @@
+{
+  "en": {
+    "title": "1202, two rooms and a wall of logs | Tinfors Creative",
+    "nav": { "look": "Look around", "plan": "Floor plan", "ask": "Ask" },
+    "hero": {
+      "heading": "1202, two rooms and a wall of logs",
+      "lead": "An 85 m² apartment in Örebro, in a house from 1912. It’s rebuilt in 3D from a floor plan and some phone photos, and you can walk around in it.",
+      "wink": "Go on, <em>step inside.</em>"
+    },
+    "viewer": {
+      "label": "3D model of the apartment. From above, use the left and right arrow keys to spin it. Inside, use the arrow keys or W, A, S and D to walk. The buttons below take you into each room and move the furniture.",
+      "hintAbove": "Drag to spin · Click a room to step inside",
+      "hintInside": "Drag to look around · Click where you want to go",
+      "loading": "Fetching the 3D model",
+      "failed": "The 3D model wouldn’t load, so here’s a picture instead.",
+      "failedAlt": "The apartment seen from above without its ceiling, with furniture in every room",
+      "above": "From above",
+      "furniture": ["Put the furniture back", "Take out the furniture"],
+      "full": ["Fill the screen", "Leave full screen"],
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "reset": "Reset the view",
+      "rooms": { "vardagsrum": "Living room", "sovrum": "Bedroom", "matplats": "Dining area", "kok": "Kitchen", "hall": "Hall", "bad": "Bathroom" }
+    },
+    "look": {
+      "label": "Look around",
+      "heading": "Take your shoes off first",
+      "empty": "Empty",
+      "furnished": "Furnished",
+      "compare": "Drag to move the furniture in and out",
+      "items": [
+        { "image": "hall", "alt": "Hall with a wall of bare logs next to a strip of red brick. A small window with yellow bars sits in the log wall, above a black iron rack.", "title": "There’s a log wall in the hall", "text": "Bare timber, with a strip of brick beside it. The little window looks straight into the living room, so you can check who’s on the sofa before you go in." },
+        { "image": "living", "compare": true, "alt": "Living room with painted floorboards and two tall windows with a radiator under each", "title": "A living room with room to spare", "text": "About 27 m², painted floorboards and two tall windows. Drag the handle to see it with and without a sofa." },
+        { "image": "kitchen", "alt": "Pale grey kitchen with white square tiles, a steel hood, a sink and a brick chimney to the right", "title": "The chimney stayed", "text": "Pale grey fronts, white tiles, and the old brick left bare at the end of the worktop." },
+        { "image": "dining", "compare": true, "alt": "Dining area with dark floral wallpaper in white panelling, and a window at the far end", "title": "Dinner among the flowers", "text": "Dark floral wallpaper behind white panelling, all the way round to the window." },
+        { "image": "bedroom", "compare": true, "alt": "Bedroom with white walls, painted floorboards and a window in an alcove", "title": "A bedroom with a nook", "text": "About 25 m², with the window tucked into an alcove. That’s where the armchair goes." },
+        { "image": "bath", "images": ["bath-shower", "bath-wash"], "alts": ["Bathroom with white tiles, a towel rail, a toilet and a glass shower", "The same bathroom from the other end, with a washing machine and dryer stacked in the corner"], "title": "Small, but it does the laundry", "text": "Shower, toilet and sink in about 4 m². The washing machine and the dryer stand on top of each other in the corner." }
+      ],
+      "note": "These pictures are drawn from the 3D model. The log wall, the brick, the kitchen and the bathroom follow the photos. The furniture and the view outside are made up."
+    },
+    "plan": {
+      "label": "Floor plan",
+      "heading": "Two big rooms and one long one",
+      "alt": "The apartment from straight above: bedroom top left, living room top right, and below them the dining area, kitchen, bathroom and hall in a row from left to right",
+      "hint": "Click a number to step into that room",
+      "go": "Step into",
+      "rooms": [
+        { "id": "vardagsrum", "at": [57.2, 50.5], "name": "Living room", "text": "About 27 m², with a door to the bedroom and one to the kitchen." },
+        { "id": "sovrum", "at": [32.1, 45.1], "name": "Bedroom", "text": "About 25 m² with the alcove." },
+        { "id": "matplats", "at": [25.6, 71.5], "name": "Dining area", "text": "A window at the end and room for a round table." },
+        { "id": "kok", "at": [53.6, 76.9], "name": "Kitchen", "text": "Together with the dining area, about 20 m²." },
+        { "id": "hall", "at": [72.7, 76.9], "name": "Hall", "text": "About 9 m², with sliding wardrobes on both sides of the front door." },
+        { "id": "bad", "at": [68.2, 86.5], "name": "Bathroom", "text": "About 4 m²." }
+      ]
+    },
+    "size": {
+      "label": "Size and material",
+      "heading": "The cut list, more or less",
+      "rows": [
+        ["Floor space", "85 m²"],
+        ["Ceiling", "2.70 m"],
+        ["Built", "1912"],
+        ["Renovated", "2023"],
+        ["Living room", "About 5.1 × 5.3 m"],
+        ["Bedroom", "About 5.4 × 4.3 m, plus the alcove"],
+        ["Floors", "Painted boards, dark tiles in the hall"],
+        ["Walls", "Plaster, logs, brick and flowers"]
+      ]
+    },
+    "before": {
+      "label": "Before you order curtains",
+      "heading": "Drawn from photos, not with a tape measure",
+      "text": [
+        "The floor plan had no measurements on it. It was scaled until the floor came to 85 m², so every length here is a good guess. Measure before you buy a sofa.",
+        "The little window in the hall isn’t on the plan at all. It was placed by looking at three photos. No photo showed the whole bedroom, so its walls and floor are borrowed from the living room."
+      ]
+    },
+    "ask": {
+      "label": "From the bench",
+      "heading": "Got a place worth walking around in?",
+      "text": "Or one you’d like to show before anyone visits? Tell me about it, and let’s see what comes out of a floor plan and a few photos.",
+      "button": "Ask about 1202"
+    }
+  },
+  "sv": {
+    "title": "1202, två rum och en vägg av timmer | Tinfors Creative",
+    "nav": { "look": "Se dig om", "plan": "Planlösning", "ask": "Fråga" },
+    "hero": {
+      "heading": "1202, två rum och en vägg av timmer",
+      "lead": "En lägenhet på 85 m² i Örebro, i ett hus från 1912. Den är återskapad i 3D från en planritning och några mobilbilder, och du kan gå runt i den.",
+      "wink": "Kom igen, <em>kliv in.</em>"
+    },
+    "viewer": {
+      "label": "3D-modell av lägenheten. Ovanifrån snurrar du den med vänster och höger piltangent. Inne går du med piltangenterna eller W, A, S och D. Knapparna nedanför tar dig till varje rum och flyttar möblerna.",
+      "hintAbove": "Dra för att snurra · Klicka på ett rum för att kliva in",
+      "hintInside": "Dra för att se dig om · Klicka dit du vill gå",
+      "loading": "Hämtar 3D-modellen",
+      "failed": "3D-modellen gick inte att ladda, så här kommer en bild i stället.",
+      "failedAlt": "Lägenheten uppifrån utan tak, med möbler i alla rum",
+      "above": "Ovanifrån",
+      "furniture": ["Ställ in möblerna", "Bär ut möblerna"],
+      "full": ["Fyll skärmen", "Lämna helskärm"],
+      "zoomIn": "Zooma in",
+      "zoomOut": "Zooma ut",
+      "reset": "Återställ vyn",
+      "rooms": { "vardagsrum": "Vardagsrum", "sovrum": "Sovrum", "matplats": "Matplats", "kok": "Kök", "hall": "Hall", "bad": "Badrum" }
+    },
+    "look": {
+      "label": "Se dig om",
+      "heading": "Ta av dig skorna först",
+      "empty": "Tomt",
+      "furnished": "Möblerat",
+      "compare": "Dra för att bära möblerna in och ut",
+      "items": [
+        { "image": "hall", "alt": "Hall med en vägg av bart timmer bredvid ett fält av rött tegel. I timmerväggen sitter ett litet fönster med gula spröjsar, ovanför en svart smideshylla.", "title": "Det är timmer i hallen", "text": "Synliga stockar, med ett fält tegel bredvid. Det lilla fönstret vetter rakt in i vardagsrummet, så du ser vem som ligger i soffan innan du går in." },
+        { "image": "living", "compare": true, "alt": "Vardagsrum med målat trägolv och två höga fönster med element under", "title": "Ett vardagsrum med plats över", "text": "Cirka 27 m², målat trägolv och två höga fönster. Dra i handtaget för att se det med och utan soffa." },
+        { "image": "kitchen", "alt": "Ljusgrått kök med vitt kakel, rostfri fläkt, diskho och en murstock av tegel till höger", "title": "Murstocken fick stå kvar", "text": "Ljusgrå luckor, vitt kakel och det gamla teglet framme i slutet av bänken." },
+        { "image": "dining", "compare": true, "alt": "Matplats med mörk blommig tapet i vit panel och ett fönster längst bort", "title": "Middag bland blommorna", "text": "Mörk blommig tapet i vit panel, hela vägen runt till fönstret." },
+        { "image": "bedroom", "compare": true, "alt": "Sovrum med vita väggar, målat trägolv och ett fönster i en alkov", "title": "Ett sovrum med vrå", "text": "Cirka 25 m², med fönstret indraget i en alkov. Där ska fåtöljen stå." },
+        { "image": "bath", "images": ["bath-shower", "bath-wash"], "alts": ["Badrum med vitt kakel, handdukstork, toalett och glasdusch", "Samma badrum från andra hållet, med tvättmaskin och torktumlare på varandra i hörnet"], "title": "Litet, men sköter tvätten", "text": "Dusch, toalett och handfat på cirka 4 m². Tvättmaskinen och torktumlaren står på varandra i hörnet." }
+      ],
+      "note": "Bilderna är ritade från 3D-modellen. Timmerväggen, teglet, köket och badrummet följer fotona. Möblerna och utsikten är påhittade."
+    },
+    "plan": {
+      "label": "Planlösning",
+      "heading": "Två stora rum och ett långt",
+      "alt": "Lägenheten rakt uppifrån: sovrum uppe till vänster, vardagsrum uppe till höger, och under dem matplats, kök, badrum och hall på rad från vänster till höger",
+      "hint": "Klicka på en siffra för att kliva in i rummet",
+      "go": "Kliv in i",
+      "rooms": [
+        { "id": "vardagsrum", "at": [57.2, 50.5], "name": "Vardagsrum", "text": "Cirka 27 m², med en dörr till sovrummet och en till köket." },
+        { "id": "sovrum", "at": [32.1, 45.1], "name": "Sovrum", "text": "Cirka 25 m² med alkoven." },
+        { "id": "matplats", "at": [25.6, 71.5], "name": "Matplats", "text": "Fönster längst bort och plats för ett runt bord." },
+        { "id": "kok", "at": [53.6, 76.9], "name": "Kök", "text": "Tillsammans med matplatsen cirka 20 m²." },
+        { "id": "hall", "at": [72.7, 76.9], "name": "Hall", "text": "Cirka 9 m², med skjutdörrsgarderober på båda sidor om ytterdörren." },
+        { "id": "bad", "at": [68.2, 86.5], "name": "Badrum", "text": "Cirka 4 m²." }
+      ]
+    },
+    "size": {
+      "label": "Mått och material",
+      "heading": "Kaplistan, på ett ungefär",
+      "rows": [
+        ["Boarea", "85 m²"],
+        ["Takhöjd", "2,70 m"],
+        ["Byggår", "1912"],
+        ["Renoverad", "2023"],
+        ["Vardagsrum", "Cirka 5,1 × 5,3 m"],
+        ["Sovrum", "Cirka 5,4 × 4,3 m, plus alkoven"],
+        ["Golv", "Målade brädor, mörka plattor i hallen"],
+        ["Väggar", "Puts, timmer, tegel och blommor"]
+      ]
+    },
+    "before": {
+      "label": "Innan du beställer gardiner",
+      "heading": "Ritad efter foton, inte med måttband",
+      "text": [
+        "Det fanns inga mått på planritningen. Den skalades tills golvet blev 85 m², så alla längder här är goda gissningar. Mät innan du köper soffa.",
+        "Det lilla fönstret i hallen finns inte ens med på ritningen. Det är placerat efter tre foton. Inget foto visade hela sovrummet, så väggar och golv är lånade från vardagsrummet."
+      ]
+    },
+    "ask": {
+      "label": "Från bänken",
+      "heading": "Har du ett ställe värt att gå runt i?",
+      "text": "Eller ett du vill visa innan någon kommer på besök? Berätta, så ser vi vad det blir av en planritning och några foton.",
+      "button": "Fråga om 1202"
+    }
+  }
+}
