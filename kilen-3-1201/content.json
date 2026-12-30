@@ -1,0 +1,156 @@
+{
+  "en": {
+    "title": "Kilen 3 1201, a bedroom under the beams | Tinfors Creative",
+    "nav": { "look": "Look around", "plan": "Floor plan", "ask": "Ask" },
+    "hero": {
+      "heading": "Kilen 3 1201, a bedroom under the beams",
+      "lead": "An apartment of about 50 m², rebuilt in 3D from a floor plan, phone photos and a few measurements. It’s empty, so there’s nothing to trip over.",
+      "wink": "Go on, <em>step inside.</em>"
+    },
+    "viewer": {
+      "label": "3D model of the apartment. From above, use the left and right arrow keys to spin it. Inside, use the arrow keys or W, A, S and D to walk. The buttons below take you into each room.",
+      "hintAbove": "Drag to spin · Click a room to step inside",
+      "hintInside": "Drag to look around · Click where you want to go",
+      "loading": "Fetching the 3D model",
+      "failed": "The 3D model wouldn’t load, so here’s a picture instead.",
+      "failedAlt": "The empty apartment seen from above without its ceiling",
+      "above": "From above",
+      "full": ["Fill the screen", "Leave full screen"],
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "reset": "Reset the view",
+      "rooms": { "entre": "Hall", "allrum": "Living room", "kok": "Kitchen", "sovrum": "Bedroom", "bad": "Bathroom" }
+    },
+    "look": {
+      "label": "Look around",
+      "heading": "Mind your head in the bedroom",
+      "items": [
+        { "image": "bedroom", "alt": "Empty bedroom with a steep sloping ceiling, three dark timber posts, a triangular window above a white radiator and a patch of red brick", "title": "The roof comes all the way down", "text": "Dark timber posts, a patch of old brick and a window shaped like a slice of cake. The ceiling starts at 2.4 m and slopes down to the floor." },
+        { "image": "living", "alt": "Empty living room with pale walls and painted floorboards. A tall window sits in a niche with a radiator under it and a panelled wardrobe door on each side.", "title": "A window with its own room, almost", "text": "The window sits in a niche between two wardrobes. A desk fits there, and so does a very large plant." },
+        { "image": "kitchen", "alt": "Pale grey kitchen seen straight on, with a steel fridge to the left, white tiles, a sink and hob in the middle and two ovens to the right", "title": "4.1 metres of kitchen", "text": "Fridge at one end, ovens at the other. This wall set the scale for the whole model." },
+        { "image": "window", "alt": "Empty kitchen with a tall window to the left, a wardrobe built across the corner and an open door to the bedroom at the far end", "title": "Room for a proper table", "text": "About 17 m², with a wardrobe built across the corner on each side of the window." },
+        { "image": "shelves", "alt": "Bedroom seen towards the kitchen door, with oak shelves in a narrow niche beside the sloping ceiling and the bathroom door to the left", "title": "Shelves in the leftover corner", "text": "Four oak shelves where nothing else would fit. From here you can see straight through the kitchen and living room to the hall." },
+        { "image": "hall", "alt": "Hall in warm light with dark slate tiles, sliding mirror doors and an opening to the living room", "title": "Check your hair on the way out", "text": "Dark slate on the floor, and sliding mirror doors that make the hall look twice as big." },
+        { "image": "laundry", "alt": "Bathroom with white tiles, a stacked washing machine and dryer, a dark vanity with a mirror cabinet and a toilet", "title": "Laundry, stacked", "text": "The dryer stands on the washing machine, right beside the sink." },
+        { "image": "shower", "alt": "The same bathroom from the other end, with a glass corner shower next to the toilet", "title": "A shower in the corner", "text": "Glass doors, white tiles, and room to turn around." }
+      ],
+      "note": "These pictures are drawn from the 3D model. Rooms, joinery and fittings follow the photos. The view outside is made up."
+    },
+    "plan": {
+      "label": "Floor plan",
+      "heading": "Four doorways, almost in a row",
+      "alt": "The apartment from straight above. From left to right: hall, living room, kitchen, and then the bedroom with the bathroom below it.",
+      "hint": "Click a number to step into that room",
+      "go": "Step into",
+      "rooms": [
+        { "id": "entre", "at": [8.0, 50.6], "name": "Hall", "text": "About 3 m², including the wardrobe with the mirror doors." },
+        { "id": "allrum", "at": [26.3, 55.8], "name": "Living room", "text": "About 12 m² with the window niche." },
+        { "id": "kok", "at": [52.7, 50.6], "name": "Kitchen", "text": "About 17 m², with room to eat by the window." },
+        { "id": "sovrum", "at": [82.6, 40.3], "name": "Bedroom", "text": "About 10 m² of floor, some of it under the slope." },
+        { "id": "bad", "at": [84.4, 72.7], "name": "Bathroom", "text": "About 5 m², reached from the bedroom." }
+      ]
+    },
+    "size": {
+      "label": "Size and material",
+      "heading": "The cut list, more or less",
+      "rows": [
+        ["Floor space", "About 50 m²"],
+        ["Ceiling", "2.60 m, 2.40 m in bedroom and bath"],
+        ["Living room", "About 3.0 × 3.7 m, plus the niche"],
+        ["Kitchen", "About 4.1 × 4.4 m"],
+        ["Bedroom", "About 3.4 × 2.9 m"],
+        ["Windows", "1.1 × 1.5 m, and one triangle"],
+        ["Floors", "Painted boards, slate in the hall"],
+        ["Walls", "Plaster, tiles, timber and a bit of brick"]
+      ]
+    },
+    "before": {
+      "label": "Before you order curtains",
+      "heading": "Measured a little, guessed a little",
+      "text": ["The scale bar on the floor plan would have made the kitchen ten metres wide. So the model is scaled from the kitchen units instead, which are 4.1 m, and the floor comes out at about 50 m². Ceilings, doors and ordinary windows were measured too.", "The slope of the bedroom ceiling, the triangular window and the shelf niche are judged from photos. The shelves and the mirror wardrobe aren’t on the plan at all. Measure before you buy a bed."]
+    },
+    "ask": {
+      "label": "From the bench",
+      "heading": "Got a place worth walking around in?",
+      "text": "Or one you’d like to show before anyone visits? Tell me about it, and let’s see what comes out of a floor plan and a few photos.",
+      "button": "Ask about Kilen 3 1201"
+    }
+  },
+  "sv": {
+    "title": "Kilen 3 1201, ett sovrum under bjälkarna | Tinfors Creative",
+    "nav": { "look": "Se dig om", "plan": "Planlösning", "ask": "Fråga" },
+    "hero": {
+      "heading": "Kilen 3 1201, ett sovrum under bjälkarna",
+      "lead": "En lägenhet på cirka 50 m², återskapad i 3D från en planritning, mobilbilder och några mått. Den är tom, så det finns inget att snubbla på.",
+      "wink": "Kom igen, <em>kliv in.</em>"
+    },
+    "viewer": {
+      "label": "3D-modell av lägenheten. Ovanifrån snurrar du den med vänster och höger piltangent. Inne går du med piltangenterna eller W, A, S och D. Knapparna nedanför tar dig till varje rum.",
+      "hintAbove": "Dra för att snurra · Klicka på ett rum för att kliva in",
+      "hintInside": "Dra för att se dig om · Klicka dit du vill gå",
+      "loading": "Hämtar 3D-modellen",
+      "failed": "3D-modellen gick inte att ladda, så här kommer en bild i stället.",
+      "failedAlt": "Den tomma lägenheten uppifrån utan tak",
+      "above": "Ovanifrån",
+      "full": ["Fyll skärmen", "Lämna helskärm"],
+      "zoomIn": "Zooma in",
+      "zoomOut": "Zooma ut",
+      "reset": "Återställ vyn",
+      "rooms": { "entre": "Entré", "allrum": "Allrum", "kok": "Kök", "sovrum": "Sovrum", "bad": "Badrum" }
+    },
+    "look": {
+      "label": "Se dig om",
+      "heading": "Akta huvudet i sovrummet",
+      "items": [
+        { "image": "bedroom", "alt": "Tomt sovrum med brant snedtak, tre mörka träpelare, ett triangelformat fönster ovanför ett vitt element och ett fält av rött tegel", "title": "Taket går hela vägen ner", "text": "Mörka stolpar, en bit gammalt tegel och ett fönster format som en tårtbit. Taket börjar på 2,4 m och lutar ner mot golvet." },
+        { "image": "living", "alt": "Tomt allrum med ljusa väggar och målat trägolv. Ett högt fönster sitter i en nisch med element under och en spegelindelad garderobsdörr på var sida.", "title": "Ett fönster med nästan eget rum", "text": "Fönstret sitter i en nisch mellan två garderober. Där får ett skrivbord plats, eller en väldigt stor växt." },
+        { "image": "kitchen", "alt": "Ljusgrått kök rakt framifrån med rostfri kyl till vänster, vitt kakel, diskho och häll i mitten och två ugnar till höger", "title": "4,1 meter kök", "text": "Kylen i ena änden, ugnarna i den andra. Den här väggen gav hela modellen dess skala." },
+        { "image": "window", "alt": "Tomt kök med ett högt fönster till vänster, en garderob snett över hörnet och en öppen dörr till sovrummet längst bort", "title": "Plats för ett riktigt bord", "text": "Cirka 17 m², med en garderob snett över hörnet på var sida om fönstret." },
+        { "image": "shelves", "alt": "Sovrummet sett mot köksdörren, med ekhyllor i en smal nisch intill snedtaket och badrumsdörren till vänster", "title": "Hyllor i hörnet som blev över", "text": "Fyra ekhyllor där inget annat fick plats. Härifrån ser du rakt genom kök och allrum till entrén." },
+        { "image": "hall", "alt": "Entré i varmt ljus med mörkt skiffergolv, skjutdörrar med spegel och en öppning mot allrummet", "title": "Kolla frisyren på vägen ut", "text": "Mörk skiffer på golvet, och spegeldörrar som får entrén att se dubbelt så stor ut." },
+        { "image": "laundry", "alt": "Badrum med vitt kakel, tvättmaskin och torktumlare på varandra, mörk kommod med spegelskåp och en toalett", "title": "Tvätten på höjden", "text": "Torktumlaren står på tvättmaskinen, alldeles intill handfatet." },
+        { "image": "shower", "alt": "Samma badrum från andra hållet, med en hörndusch i glas bredvid toaletten", "title": "En dusch i hörnet", "text": "Glasdörrar, vitt kakel och plats att vända sig om." }
+      ],
+      "note": "Bilderna är ritade från 3D-modellen. Rum, snickerier och inredning följer fotona. Utsikten är påhittad."
+    },
+    "plan": {
+      "label": "Planlösning",
+      "heading": "Fyra dörröppningar, nästan på rad",
+      "alt": "Lägenheten rakt uppifrån. Från vänster till höger: entré, allrum, kök och sedan sovrummet med badrummet nedanför.",
+      "hint": "Klicka på en siffra för att kliva in i rummet",
+      "go": "Kliv in i",
+      "rooms": [
+        { "id": "entre", "at": [8.0, 50.6], "name": "Entré", "text": "Cirka 3 m², inklusive garderoben med spegeldörrar." },
+        { "id": "allrum", "at": [26.3, 55.8], "name": "Allrum", "text": "Cirka 12 m² med fönsternischen." },
+        { "id": "kok", "at": [52.7, 50.6], "name": "Kök", "text": "Cirka 17 m², med matplats vid fönstret." },
+        { "id": "sovrum", "at": [82.6, 40.3], "name": "Sovrum", "text": "Cirka 10 m² golv, en del av det under snedtaket." },
+        { "id": "bad", "at": [84.4, 72.7], "name": "Badrum", "text": "Cirka 5 m², med ingång från sovrummet." }
+      ]
+    },
+    "size": {
+      "label": "Mått och material",
+      "heading": "Kaplistan, på ett ungefär",
+      "rows": [
+        ["Boarea", "Cirka 50 m²"],
+        ["Takhöjd", "2,60 m, 2,40 m i sovrum och bad"],
+        ["Allrum", "Cirka 3,0 × 3,7 m, plus nischen"],
+        ["Kök", "Cirka 4,1 × 4,4 m"],
+        ["Sovrum", "Cirka 3,4 × 2,9 m"],
+        ["Fönster", "1,1 × 1,5 m, och en triangel"],
+        ["Golv", "Målade brädor, skiffer i entrén"],
+        ["Väggar", "Puts, kakel, trä och lite tegel"]
+      ]
+    },
+    "before": {
+      "label": "Innan du beställer gardiner",
+      "heading": "Lite mätt, lite gissat",
+      "text": ["Enligt skalstocken på planritningen skulle köket vara tio meter brett. Därför är modellen skalad efter köksinredningen, som är 4,1 m, och då blir golvet cirka 50 m². Takhöjder, dörrar och vanliga fönster är också uppmätta.", "Snedtakets lutning, triangelfönstret och hyllnischen är bedömda från foton. Hyllorna och spegelgarderoben finns inte ens med på ritningen. Mät innan du köper säng."]
+    },
+    "ask": {
+      "label": "Från bänken",
+      "heading": "Har du ett ställe värt att gå runt i?",
+      "text": "Eller ett du vill visa innan någon kommer på besök? Berätta, så ser vi vad det blir av en planritning och några foton.",
+      "button": "Fråga om Kilen 3 1201"
+    }
+  }
+}

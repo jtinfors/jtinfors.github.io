@@ -51,6 +51,14 @@ To add a theme: create `themes/<name>/theme.js` + `style.css` and add the name t
 - `lagenhet/model/` — `lagenhet.glb` with one node per group and room, the baked light as `light-*.webp`, the view through the windows, and `rooms.json` with the room outlines and the boxes you cannot walk through. The baked light only fits this exact model, so replace them together.
 - `lagenhet/viewer.js` changes two of three.js's own shaders. If a new three.js version words them differently, the page shows a picture instead of the model, so test it after changing the version.
 
+## Apartment page: Kilen 3 1201
+
+`kilen-3-1201/` is a standalone page for a 50 m² apartment at `/kilen-3-1201/` (Swedish: `/kilen-3-1201/?lang=sv`), built like the Lägenhet page and using the same brand graphics from the `workshop` theme. The apartment is shown empty, so there is no furniture button and no picture sliders.
+
+- `kilen-3-1201/content.json` — all text in English and Swedish. `plan.rooms[].at` is each number's place on the floor plan, in percent from the left and top. The "Ask" button uses `cta.url` from the main `content.json`.
+- `kilen-3-1201/page.js` — renders the page. `kilen-3-1201/viewer.js` — the three.js viewer (from above, or walking around inside).
+- `kilen-3-1201/model/` — `kilen-3-1201.glb`, the baked light as `light-*.webp`, the view through the windows, and `rooms.json` with the room outlines, the floor you can walk on, the mirrors and the lids shown from above. The baked light only fits this exact model, so replace them together.
+
 ## Local development
 
-ES modules and `fetch` need HTTP (not `file://`): run `python3 -m http.server` and open `http://localhost:8000/?theme=<name>`, `http://localhost:8000/kol/`, `http://localhost:8000/utsikt/` or `http://localhost:8000/lagenhet/`.
+ES modules and `fetch` need HTTP (not `file://`): run `python3 -m http.server` and open `http://localhost:8000/?theme=<name>`, `http://localhost:8000/kol/`, `http://localhost:8000/utsikt/`, `http://localhost:8000/lagenhet/` or `http://localhost:8000/kilen-3-1201/`.
