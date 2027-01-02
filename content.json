@@ -1,23 +1,37 @@
 {
   "meta": {
-    "title": "Jens Tinfors | AI creative technologist",
-    "description": "Jens Tinfors – AI creative technologist based in Sweden with 25+ years as a senior full-stack developer.",
+    "title": "Jens Tinfors | Tech consultant – AI, web & mobile",
+    "description": "Jens Tinfors – independent tech consultant based in Sweden. AI-assisted development, web and mobile apps, and technical leadership, backed by 25+ years as a senior full-stack developer.",
     "domain": "jenstinfors.com"
   },
-  "name": { "first": "Jens", "last": "Tinfors", "full": "Jens Tinfors" },
-  "role": "AI creative technologist",
+  "name": {
+    "first": "Jens",
+    "last": "Tinfors",
+    "full": "Jens Tinfors"
+  },
+  "role": "Tech consultant",
+  "headline": "Tech consultant for <em>AI, web &amp; mobile.</em>",
+  "lead": "I help teams build and ship software, and make AI a real part of how they work. 25+ years as a senior full-stack developer, from startups to platforms used by millions.",
   "location": "Sweden",
   "experience": "25+",
   "tagline": "From startups to platforms used by millions",
-  "skills": ["React", "Next.js", "SwiftUI", "Jetpack Compose"],
-  "photo": { "src": "images/jens.png", "alt": "Jens Tinfors" },
+  "skills": [
+    "React",
+    "Next.js",
+    "SwiftUI",
+    "Jetpack Compose"
+  ],
+  "photo": {
+    "src": "images/jens.png",
+    "alt": "Jens Tinfors"
+  },
   "company": {
     "name": "Tinfors Creative AB",
     "url": "https://foretagsinfo.bolagsverket.se/sok-foretagsinformation-web/foretag/5591819361/foretagsform/AB",
     "logo": "images/mosshoken.png"
   },
   "intro": [
-    "Hi! I&#39;m Jens Tinfors, an AI creative technologist based in Sweden. I spent 25+ years as a senior full-stack developer building production systems, from startups to platforms used by millions. Today I focus on AI: building real products with it and using it to change how software gets made.",
+    "Hi! I&#39;m Jens Tinfors, an independent tech consultant based in Sweden. I spent 25+ years as a senior full-stack developer building production systems, from startups to platforms used by millions. Today I focus on AI: building real products with it and using it to change how software gets made.",
     "My background is in React, Next.js and JavaScript, as well as mobile development with SwiftUI and Jetpack Compose. That full-stack experience is what I bring to working with AI: knowing how to prompt agents well and how to judge whether what they produce is actually good. A strong sense of ownership and curiosity for the full product still draws me across the entire tech stack <i>(see Curriculum Vitae below)</i>.",
     "I prioritize pragmatic, maintainable solutions that deliver value quickly. User impact over technical elegance: good engineering matters, but making a difference for end-users matters more. I also believe a collaborative, high-energy team culture is just as important as the technical work itself."
   ],
@@ -26,6 +40,28 @@
   "randomFact": {
     "label": "Random fact about me:",
     "text": "I hold a Journeyman&#39;s Certificate in fine woodworking 👨‍🔧 🪑"
+  },
+  "services": {
+    "heading": "What I offer",
+    "lead": "Senior, hands-on help: I plan it, build it and ship it with your team.",
+    "items": [
+      {
+        "title": "AI-assisted development",
+        "text": "Bring AI agents into how your team builds software: workflows, prompting and review practices, so you gain speed without losing quality."
+      },
+      {
+        "title": "AI products &amp; prototypes",
+        "text": "Turn an AI idea into a working product. Prototype fast, test it with real users, then take it to production."
+      },
+      {
+        "title": "Web &amp; mobile apps",
+        "text": "Full-stack delivery with React, Next.js and Node.js on the web, and SwiftUI and Jetpack Compose on mobile."
+      },
+      {
+        "title": "Tech lead &amp; architecture",
+        "text": "Technical leadership, system design and product ownership, including experimentation and A/B testing at scale."
+      }
+    ]
   },
   "leadership": {
     "heading": "Leadership &amp; Responsibilities",
@@ -39,7 +75,10 @@
   "cta": {
     "text": "Available for consulting engagements",
     "linkText": "let&#39;s talk",
-    "url": "https://www.linkedin.com/in/jenstinfors/"
+    "url": "https://www.linkedin.com/in/jenstinfors/",
+    "heading": "Have a project in mind?",
+    "body": "Tell me what you are building. I take on consulting engagements, remote or on-site in Sweden.",
+    "button": "Let&#39;s talk"
   },
   "cv": {
     "heading": "Curriculum Vitae",
@@ -139,11 +178,29 @@
     "github": "https://github.com/jtinfors"
   },
   "buzzwords": [
-    "React", "Next.js", "SwiftUI", "Jetpack Compose", "Node.js", "TypeScript",
-    "Full Stack Development", "Product Ownership", "A/B Testing", "Streaming Platforms",
-    "CSS Modules", "Ruby on Rails", "System Architecture", "Mobile Development",
-    "API Design", "Team Leadership", "IoT Systems", "Agile Development", "React Native",
-    "Python & Django", "AI creative technologist", "Performance Optimisation",
-    "Cross-platform Apps", "25+ Years Experience"
+    "React",
+    "Next.js",
+    "SwiftUI",
+    "Jetpack Compose",
+    "Node.js",
+    "TypeScript",
+    "Full Stack Development",
+    "Product Ownership",
+    "A/B Testing",
+    "Streaming Platforms",
+    "CSS Modules",
+    "Ruby on Rails",
+    "System Architecture",
+    "Mobile Development",
+    "API Design",
+    "Team Leadership",
+    "IoT Systems",
+    "Agile Development",
+    "React Native",
+    "Python & Django",
+    "Tech Consulting",
+    "Performance Optimisation",
+    "Cross-platform Apps",
+    "25+ Years Experience"
   ]
 }

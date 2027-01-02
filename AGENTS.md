@@ -12,17 +12,17 @@ Changes pushed to the `master` branch are automatically deployed via GitHub Page
 
 ## Architecture
 
-The site renders shared content into the **`workshop` theme**, which implements the Tinfors Creative brand identity (Birch/Walnut wood tones, Tomato/Mustard/Robin's Egg accents, Fraunces + Instrument Sans + DM Mono, the curl mark, dovetails, end grain, shavings, the rule). The older themes are kept and can be previewed with `?theme=<name>`.
+The site renders shared content into the **`tech` theme**: a clean, light, mobile-first design for the consulting offer (Geist + Geist Mono, a vermilion-to-magenta accent, the original `{;}` hexagon icon from `favicon.ico` as its mark). It leads with `headline`, `lead` and the CTA, then `services`, about, CV and a contact band. The CSS is written mobile first (base styles for phones, `min-width` queries at 640px and 960px). The older themes are kept and can be previewed with `?theme=<name>`; `workshop` (the woodworking brand design) is still used by the Kol, Utsikt and apartment pages.
 
 - `index.html` — minimal shell; loads `js/main.js` and hides the body until the theme has rendered.
-- `content.json` — **all site text** (intro, leadership, CV entries, links, buzzwords). Edit text here, never in themes. Strings are HTML snippets (use `&amp;`, `&#39;` etc.), except `buzzwords` which are plain text.
-- `js/main.js` — `DEFAULT_THEME` (`workshop`), theme list (`THEMES`), `?theme=<name>` override, loads CSS and renders.
+- `content.json` — **all site text** (headline, lead, services, intro, leadership, CV entries, CTA, links, buzzwords). Edit text here, never in themes. Strings are HTML snippets (use `&amp;`, `&#39;` etc.), except `buzzwords` which are plain text.
+- `js/main.js` — `DEFAULT_THEME` (`tech`), theme list (`THEMES`), `?theme=<name>` override, loads CSS and renders.
 - `js/shared.js` — helpers used by themes (period formatting, CTA/fact lines, footer links, SVG icons).
 - `themes/<name>/theme.js` — exports `render(content)` returning the page markup, plus optional `fonts`, `stylesheets`, `bodyClass` and `init(content)` (for scripts like the typewriter).
 - `themes/<name>/style.css` — that theme's styles.
-- `images/` — logos and photos; `images/mark.svg` is the curl mark (favicon).
+- `images/` — logos and photos; `favicon.ico` (root) is the site favicon, `images/mark.svg` the curl mark (favicon of the product pages).
 
-Themes: `workshop` (default, the brand design), `classic` (original gold header with typewriter, uses Tachyons), `brutalist`, `editorial`, `green`, `luxury`, `maximalist`, `minimalist`, `organic`, `playful`, `latent` (generative wood grain, dithered portrait, streaming intro).
+Themes: `tech` (default, the consulting design), `workshop` (woodworking brand design), `classic` (original gold header with typewriter, uses Tachyons), `brutalist`, `editorial`, `green`, `luxury`, `maximalist`, `minimalist`, `organic`, `playful`, `latent` (generative wood grain, dithered portrait, streaming intro).
 
 To add a theme: create `themes/<name>/theme.js` + `style.css` and add the name to `THEMES` in `js/main.js` (set `DEFAULT_THEME` to make it the live design).
 

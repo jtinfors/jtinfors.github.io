@@ -1,9 +1,10 @@
-// Renders content.json with the site design (the "workshop" theme).
+// Renders content.json with the site design (the "tech" theme).
 // Older themes can still be previewed with ?theme=<name>, e.g. https://jenstinfors.com/?theme=brutalist
 
-export const DEFAULT_THEME = 'workshop';
+export const DEFAULT_THEME = 'tech';
 
 export const THEMES = [
+  'tech',
   'workshop',
   'classic',
   'brutalist',
